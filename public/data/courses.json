@@ -1,0 +1,134 @@
+[
+  {
+    "id": "CO3057",
+    "code": "CO3057",
+    "name": "Digital Image Processing",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Môn học trang bị kiến thức cơ bản về xử lý ảnh số: biểu diễn ảnh số, biến đổi không gian, lọc ảnh miền không gian và miền tần số (Fourier Transform), phục hồi ảnh, phân đoạn ảnh (Segmentation), và hình thái học ảnh (Morphology).",
+    "prerequisite": "CO2003 (DSA), MT1003 (Giải tích 1)",
+    "tags": ["image", "processing", "cv", "computer-vision", "fourier", "filtering"],
+    "featured": true
+  },
+  {
+    "id": "CO2003",
+    "code": "CO2003",
+    "name": "Cấu trúc dữ liệu và Giải thuật",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 4,
+    "description": "Cung cấp các cấu trúc dữ liệu nền tảng (Array, Linked List, Stack, Queue, Tree, AVL, Red-Black Tree, B-Tree, Graph, Hash Table) và các thuật toán tìm kiếm, sắp xếp, duyệt đồ thị, giải thuật quy hoạch động, tham lam.",
+    "prerequisite": "CO1005 (Nhập môn Lập trình)",
+    "tags": ["dsa", "algorithms", "data-structures", "trees", "graphs", "sorting"],
+    "featured": true
+  },
+  {
+    "id": "CO2017",
+    "code": "CO2017",
+    "name": "Hệ điều hành",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Nghiên cứu nguyên lý cấu trúc và hoạt động của hệ điều hành hiện đại: Quản lý tiến trình & luồng, định thời CPU, đồng bộ tiến trình (Semaphore, Mutex), Deadlock, quản lý bộ nhớ (Paging, Segmentation, Virtual Memory) và hệ thống tập tin.",
+    "prerequisite": "CO2013 (Kiến trúc Máy tính)",
+    "tags": ["os", "operating-systems", "processes", "threads", "deadlock", "memory-management"],
+    "featured": true
+  },
+  {
+    "id": "CO3093",
+    "code": "CO3093",
+    "name": "Mạng máy tính",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Kiến trúc mạng Internet và mô hình phân tầng OSI / TCP-IP. Chi tiết các tầng Application (HTTP, DNS, SMTP), Transport (TCP, UDP, Congestion Control), Network (IP, Routing: OSPF, BGP) và Data Link.",
+    "prerequisite": "CO2017 (Hệ điều hành)",
+    "tags": ["network", "tcp-ip", "routing", "transport", "dns", "http"],
+    "featured": true
+  },
+  {
+    "id": "CO3005",
+    "code": "CO3005",
+    "name": "Công nghệ phần mềm",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Quy trình phát triển phần mềm (Agile/Scrum, Waterfall), phân tích yêu cầu (Use Cases, User Stories), thiết kế kiến trúc hệ thống, Design Patterns (GoF), Clean Architecture, và kiểm thử phần mềm.",
+    "prerequisite": "CO2003 (Cấu trúc dữ liệu và Giải thuật)",
+    "tags": ["software-engineering", "se", "agile", "scrum", "design-patterns", "testing"],
+    "featured": false
+  },
+  {
+    "id": "CO2013",
+    "code": "CO2013",
+    "name": "Kiến trúc Máy tính",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Tập lệnh MIPS/RISC-V, đường truyền dữ liệu (Datapath), kỹ thuật Pipelining, bộ nhớ Cache (Direct-mapped, Set-associative), và kiến trúc bộ vi xử lý hiện đại.",
+    "prerequisite": "CO1023 (Hệ thống số)",
+    "tags": ["architecture", "mips", "risc-v", "pipeline", "cache"],
+    "featured": false
+  },
+  {
+    "id": "MT1003",
+    "code": "MT1003",
+    "name": "Giải tích 1",
+    "faculty": "Khoa Khoa học Ứng dụng",
+    "credits": 4,
+    "description": "Hàm số một biến số thực, giới hạn và sự liên tục, đạo hàm và vi phân, tích phân bất định và xác định, chuỗi số và chuỗi hàm, chuỗi lũy thừa Taylor-Maclaurin.",
+    "prerequisite": "Toán phổ thông",
+    "tags": ["calculus", "math", "derivatives", "integrals", "series"],
+    "featured": true
+  },
+  {
+    "id": "MT2013",
+    "code": "MT2013",
+    "name": "Xác suất và Thống kê",
+    "faculty": "Khoa Khoa học Ứng dụng",
+    "credits": 3,
+    "description": "Không gian biến cố và xác suất, biến ngẫu nhiên một chiều và nhiều chiều, các phân phối xác suất thông dụng (Binomial, Poisson, Normal, Student), ước lượng tham số và kiểm định giả thuyết thống kê.",
+    "prerequisite": "MT1003 (Giải tích 1)",
+    "tags": ["probability", "statistics", "distributions", "hypothesis-testing", "estimation"],
+    "featured": false
+  },
+  {
+    "id": "EE2001",
+    "code": "EE2001",
+    "name": "Mạch điện 1",
+    "faculty": "Khoa Điện - Điện tử",
+    "credits": 3,
+    "description": "Các định luật cơ bản KCL, KVL trong mạch điện. Phương pháp phân tích mạch điện một chiều và xoay chiều sin. Mạch cộng hưởng, công suất tác dụng và phản kháng, mạch ba pha.",
+    "prerequisite": "Vật lý đại cương 2",
+    "tags": ["circuit", "kcl", "kvl", "ac-power", "resonance"],
+    "featured": false
+  },
+  {
+    "id": "IM1023",
+    "code": "IM1023",
+    "name": "Quản trị học đại cương",
+    "faculty": "Khoa Quản lý Công nghiệp",
+    "credits": 2,
+    "description": "Tổng quan về quản trị trong tổ chức: Hoạch định chiến lược, tổ chức bộ máy, lãnh đạo và tạo động lực cho nhân viên, kiểm soát và ra quyết định quản trị.",
+    "prerequisite": "Không có",
+    "tags": ["management", "leadership", "planning", "organization"],
+    "featured": false
+  },
+  {
+    "id": "CO3109",
+    "code": "CO3109",
+    "name": "Trí tuệ nhân tạo",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Các giải thuật tìm kiếm không gian trạng thái (A*, Heuristic, Minimax Alpha-Beta), biểu diễn tri thức và suy diễn logic, học máy cơ bản (Linear Regression, Decision Tree, Neural Networks).",
+    "prerequisite": "CO2003 (DSA), MT2013 (Xác suất thống kê)",
+    "tags": ["ai", "artificial-intelligence", "a-star", "minimax", "machine-learning"],
+    "featured": false
+  },
+  {
+    "id": "CO4033",
+    "code": "CO4033",
+    "name": "An ninh mạng và Bảo mật",
+    "faculty": "Khoa Khoa học và Kỹ thuật Máy tính",
+    "credits": 3,
+    "description": "Mã hóa đối xứng (AES, DES) và bất đối xứng (RSA, ECC), hàm băm và chữ ký số, chứng chỉ số SSL/TLS, các hình thức tấn công mạng và kỹ thuật phòng thủ.",
+    "prerequisite": "CO3093 (Mạng máy tính)",
+    "tags": ["security", "cryptography", "rsa", "aes", "ssl", "cybersecurity"],
+    "featured": false
+  }
+]

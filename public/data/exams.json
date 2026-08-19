@@ -1,0 +1,216 @@
+[
+  {
+    "id": "exam_co3057_hk251_final",
+    "courseId": "CO3057",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 8,
+    "openBook": false,
+    "difficulty": 4.2,
+    "url": "https://drive.google.com/file/d/sample-exam-co3057-hk251-final/view",
+    "lecturer": "TS. Nguyễn Văn A",
+    "topics": [
+      { "name": "Fourier Transform", "weight": 30 },
+      { "name": "Image Filtering", "weight": 25 },
+      { "name": "Segmentation", "weight": 25 },
+      { "name": "Morphology", "weight": 20 }
+    ]
+  },
+  {
+    "id": "exam_co3057_hk241_final",
+    "courseId": "CO3057",
+    "semester": "HK241",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 8,
+    "openBook": false,
+    "difficulty": 4.0,
+    "url": "https://drive.google.com/file/d/sample-exam-co3057-hk241-final/view",
+    "lecturer": "TS. Nguyễn Văn A",
+    "topics": [
+      { "name": "Fourier Transform", "weight": 25 },
+      { "name": "Image Filtering", "weight": 25 },
+      { "name": "Segmentation", "weight": 30 },
+      { "name": "Morphology", "weight": 20 }
+    ]
+  },
+  {
+    "id": "exam_co3057_hk231_final",
+    "courseId": "CO3057",
+    "semester": "HK231",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 10,
+    "openBook": true,
+    "difficulty": 3.9,
+    "url": "https://drive.google.com/file/d/sample-exam-co3057-hk231-final/view",
+    "lecturer": "TS. Nguyễn Văn A",
+    "topics": [
+      { "name": "Fourier Transform", "weight": 30 },
+      { "name": "Image Filtering", "weight": 20 },
+      { "name": "Segmentation", "weight": 25 },
+      { "name": "Color Models (RGB/HSI)", "weight": 25 }
+    ]
+  },
+  {
+    "id": "exam_co3057_hk221_final",
+    "courseId": "CO3057",
+    "semester": "HK221",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 8,
+    "openBook": false,
+    "difficulty": 3.6,
+    "url": "https://drive.google.com/file/d/sample-exam-co3057-hk221-final/view",
+    "lecturer": "ThS. Trần Thị B",
+    "topics": [
+      { "name": "Fourier Transform", "weight": 20 },
+      { "name": "Image Filtering", "weight": 20 },
+      { "name": "Histogram Equalization", "weight": 30 },
+      { "name": "Segmentation", "weight": 30 }
+    ]
+  },
+  {
+    "id": "exam_co3057_hk251_midterm",
+    "courseId": "CO3057",
+    "semester": "HK251",
+    "type": "midterm",
+    "durationMinutes": 60,
+    "questionCount": 25,
+    "openBook": false,
+    "difficulty": 3.5,
+    "url": "https://drive.google.com/file/d/sample-exam-co3057-hk251-midterm/view",
+    "lecturer": "TS. Nguyễn Văn A",
+    "topics": [
+      { "name": "Spatial Transformations", "weight": 40 },
+      { "name": "Image Filtering", "weight": 40 },
+      { "name": "Histogram Processing", "weight": 20 }
+    ]
+  },
+  {
+    "id": "exam_co2003_hk251_final",
+    "courseId": "CO2003",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 40,
+    "openBook": false,
+    "difficulty": 4.5,
+    "url": "https://drive.google.com/file/d/sample-exam-dsa-hk251/view",
+    "lecturer": "PGS.TS. Lê Hoài B",
+    "topics": [
+      { "name": "AVL & Red-Black Tree", "weight": 30 },
+      { "name": "Graph Algorithms (Dijkstra/Prim)", "weight": 30 },
+      { "name": "Hash Table & Collisions", "weight": 20 },
+      { "name": "Sorting Complexity", "weight": 20 }
+    ]
+  },
+  {
+    "id": "exam_co2003_hk242_final",
+    "courseId": "CO2003",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 35,
+    "openBook": false,
+    "difficulty": 4.3,
+    "url": "https://drive.google.com/file/d/sample-exam-dsa-hk242/view",
+    "lecturer": "PGS.TS. Lê Hoài B",
+    "topics": [
+      { "name": "AVL & Red-Black Tree", "weight": 35 },
+      { "name": "Graph Algorithms (Dijkstra/Prim)", "weight": 25 },
+      { "name": "B-Tree Insertion/Deletion", "weight": 25 },
+      { "name": "Heap & Priority Queue", "weight": 15 }
+    ]
+  },
+  {
+    "id": "exam_co2003_hk241_final",
+    "courseId": "CO2003",
+    "semester": "HK241",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 40,
+    "openBook": false,
+    "difficulty": 4.1,
+    "url": "https://drive.google.com/file/d/sample-exam-dsa-hk241/view",
+    "lecturer": "TS. Phạm Quang C",
+    "topics": [
+      { "name": "AVL & Red-Black Tree", "weight": 25 },
+      { "name": "Graph Algorithms (Dijkstra/Prim)", "weight": 35 },
+      { "name": "Dynamic Programming", "weight": 25 },
+      { "name": "Sorting Complexity", "weight": 15 }
+    ]
+  },
+  {
+    "id": "exam_co2017_hk251_final",
+    "courseId": "CO2017",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 6,
+    "openBook": false,
+    "difficulty": 4.0,
+    "url": "https://drive.google.com/file/d/sample-exam-os-hk251/view",
+    "lecturer": "TS. Phạm Quang C",
+    "topics": [
+      { "name": "Process Synchronization (Semaphore)", "weight": 35 },
+      { "name": "Virtual Memory & Page Replacement", "weight": 30 },
+      { "name": "Deadlock (Banker's Algorithm)", "weight": 20 },
+      { "name": "CPU Scheduling", "weight": 15 }
+    ]
+  },
+  {
+    "id": "exam_co2017_hk242_final",
+    "courseId": "CO2017",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 5,
+    "openBook": false,
+    "difficulty": 3.8,
+    "url": "https://drive.google.com/file/d/sample-exam-os-hk242/view",
+    "lecturer": "TS. Phạm Quang C",
+    "topics": [
+      { "name": "Process Synchronization (Semaphore)", "weight": 40 },
+      { "name": "Virtual Memory & Page Replacement", "weight": 25 },
+      { "name": "File System Architecture", "weight": 20 },
+      { "name": "CPU Scheduling", "weight": 15 }
+    ]
+  },
+  {
+    "id": "exam_co3093_hk251_final",
+    "courseId": "CO3093",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 75,
+    "questionCount": 45,
+    "openBook": false,
+    "difficulty": 3.7,
+    "url": "https://drive.google.com/file/d/sample-exam-network-hk251/view",
+    "lecturer": "PGS.TS. Vũ Đình E",
+    "topics": [
+      { "name": "IP Subnetting & CIDR", "weight": 30 },
+      { "name": "TCP Flow & Congestion Control", "weight": 30 },
+      { "name": "Routing Algorithms (Dijkstra/Bellman-Ford)", "weight": 25 },
+      { "name": "Application Protocols (HTTP/DNS)", "weight": 15 }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk251_final",
+    "courseId": "MT1003",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.4,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus-hk251/view",
+    "lecturer": "Bộ môn Toán ứng dụng",
+    "topics": [
+      { "name": "Tích phân suy rộng", "weight": 35 },
+      { "name": "Chuỗi số & Chuỗi lũy thừa", "weight": 35 },
+      { "name": "Đạo hàm & Cực trị hàm 1 biến", "weight": 30 }
+    ]
+  }
+]

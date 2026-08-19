@@ -1,0 +1,233 @@
+[
+  {
+    "id": "doc_co3057_001",
+    "courseId": "CO3057",
+    "title": "Syllabus & Đề cương chi tiết môn Xử lý ảnh số",
+    "type": "syllabus",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn Văn A",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-syllabus-co3057/view",
+    "description": "Chuẩn đầu ra, kế hoạch giảng dạy 15 tuần và thang điểm đánh giá."
+  },
+  {
+    "id": "doc_co3057_002",
+    "courseId": "CO3057",
+    "title": "Lecture 01-04: Digital Image Fundamentals & Spatial Transformations",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn Văn A",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-lecture-co3057-01/view",
+    "description": "Cơ sở ảnh số, lấy mẫu, lượng tử hóa và các phép biến đổi không gian cơ bản."
+  },
+  {
+    "id": "doc_co3057_003",
+    "courseId": "CO3057",
+    "title": "Lecture 05-07: Image Enhancement & Filtering (Spatial & Frequency)",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn Văn A",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-lecture-co3057-02/view",
+    "description": "Lọc không gian tuyến tính & phi tuyến, biến đổi Fourier 2D và bộ lọc tần số (ILPF, BLPF, GLPF)."
+  },
+  {
+    "id": "doc_co3057_004",
+    "courseId": "CO3057",
+    "title": "Lecture 08-11: Image Segmentation & Morphological Processing",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn Văn A",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-lecture-co3057-03/view",
+    "description": "Kỹ thuật tách biên Sobel/Canny, phân đoạn ngưỡng Otsu, phép co giãn và xói mòn hình thái."
+  },
+  {
+    "id": "doc_co3057_005",
+    "courseId": "CO3057",
+    "title": "Bộ bài tập lớn Lab & Lời giải mẫu OpenCV Python",
+    "type": "solution",
+    "semester": "HK251",
+    "lecturer": "ThS. Trần Thị B",
+    "format": "zip",
+    "url": "https://github.com/sample/dip-assignments-solutions",
+    "description": "Source code mẫu Python 5 bài Lab xử lý ảnh thực tế."
+  },
+  {
+    "id": "doc_co3057_006",
+    "courseId": "CO3057",
+    "title": "Tóm tắt công thức trọng tâm thi Cuối kỳ Xử lý ảnh",
+    "type": "note",
+    "semester": "HK242",
+    "lecturer": "K20 Academic Club",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-cheatsheet-dip/view",
+    "description": "Cheatsheet 4 trang gồm toàn bộ công thức Fourier 2D, ma trận tích chập và Otsu Threshold."
+  },
+  {
+    "id": "doc_co3057_007",
+    "courseId": "CO3057",
+    "title": "Sách tham khảo: Digital Image Processing (Gonzalez & Woods 4th Ed)",
+    "type": "reference",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn Văn A",
+    "format": "pdf",
+    "url": "https://archive.org/details/digital-image-processing-gonzalez",
+    "description": "Giáo trình kinh điển về môn Xử lý ảnh số."
+  },
+  {
+    "id": "doc_co2003_001",
+    "courseId": "CO2003",
+    "title": "Slide bài giảng toàn tập DSA (Cây nhị phân, AVL, Graph, Splay Tree)",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "PGS.TS. Lê Hoài B",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-dsa-lectures/view",
+    "description": "Trọn bộ 12 chương bài giảng Cấu trúc dữ liệu và Giải thuật."
+  },
+  {
+    "id": "doc_co2003_002",
+    "courseId": "CO2003",
+    "title": "Tổng hợp bài tập thực hành C++ Cấu trúc dữ liệu có Testcases",
+    "type": "exercise",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Khoa học Máy tính",
+    "format": "zip",
+    "url": "https://github.com/sample/dsa-lab-assignments",
+    "description": "Tập bài tập B-Tree, AVL Tree rotation và Dijkstra / Prim code C++."
+  },
+  {
+    "id": "doc_co2003_003",
+    "courseId": "CO2003",
+    "title": "Giải chi tiết bài tập lớn Assignment 1 & 2 DSA",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "Mentor Team",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-dsa-assg-solution/view",
+    "description": "Hướng dẫn thiết kế kiến trúc và cài đặt cấu trúc dữ liệu cho bài tập lớn."
+  },
+  {
+    "id": "doc_co2003_004",
+    "courseId": "CO2003",
+    "title": "Cẩm nang ôn thi DSA: Phân tích độ phức tạp thời gian & không gian",
+    "type": "note",
+    "semester": "HK241",
+    "lecturer": "K21 Top Scorer",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-dsa-notes/view",
+    "description": "Bảng tổng hợp Big-O của tất cả cấu trúc dữ liệu và giải thuật."
+  },
+  {
+    "id": "doc_co2017_001",
+    "courseId": "CO2017",
+    "title": "Bộ slide bài giảng Hệ điều hành (10 Chuyên đề)",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Phạm Quang C",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-os-slides/view",
+    "description": "Slide đầy đủ về Process, CPU Scheduling, Synchronization và Virtual Memory."
+  },
+  {
+    "id": "doc_co2017_002",
+    "courseId": "CO2017",
+    "title": "Tài liệu hướng dẫn thực hành Lab xv6 & C Linux System Calls",
+    "type": "exercise",
+    "semester": "HK251",
+    "lecturer": "ThS. Đỗ Minh D",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-os-lab-xv6/view",
+    "description": "Hướng dẫn cài đặt system call và scheduler trong hệ điều hành giáo dục xv6."
+  },
+  {
+    "id": "doc_co2017_003",
+    "courseId": "CO2017",
+    "title": "Tóm tắt ôn tập: Các bài toán Đồng bộ tiến trình kinh điển (Dining Philosophers, Producer-Consumer)",
+    "type": "note",
+    "semester": "HK242",
+    "lecturer": "Academic Support Group",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-os-sync-notes/view",
+    "description": "Mẫu code Semaphore và Mutex giải quyết bài toán đồng bộ thường gặp trong đề thi."
+  },
+  {
+    "id": "doc_co3093_001",
+    "courseId": "CO3093",
+    "title": "Bộ Slide Bài giảng Mạng máy tính chuẩn Kurose & Ross",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "PGS.TS. Vũ Đình E",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-network-slides/view",
+    "description": "Slide từ tầng Application xuống tầng Data Link."
+  },
+  {
+    "id": "doc_co3093_002",
+    "courseId": "CO3093",
+    "title": "Tập bài tập tính toán Subnetting (Chia mạng con CIDR, VLSM)",
+    "type": "exercise",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Mạng máy tính",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-subnetting-exercises/view",
+    "description": "100 câu hỏi bài tập chia mạng con và phân tích gói tin Wireshark."
+  },
+  {
+    "id": "doc_co3093_003",
+    "courseId": "CO3093",
+    "title": "Lời giải chi tiết bài tập Wireshark Lab (HTTP, DNS, TCP)",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "Lab Assistant",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-wireshark-solutions/view",
+    "description": "Ảnh chụp gói tin và phân tích trường cờ TCP 3-way handshake."
+  },
+  {
+    "id": "doc_mt1003_001",
+    "courseId": "MT1003",
+    "title": "Đề cương và bài tập Giải tích 1 ĐHBK",
+    "type": "syllabus",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus-syllabus/view",
+    "description": "Danh mục bài tập trọng tâm trong sách bài tập Giải tích 1."
+  },
+  {
+    "id": "doc_mt1003_002",
+    "courseId": "MT1003",
+    "title": "Lời giải bài tập Tích phân suy rộng và Chuỗi số",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "CLB Gia sư Bách Khoa",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus-solutions/view",
+    "description": "Chi tiết các phương pháp xét hội tụ chuỗi: D'Alembert, Cauchy, Tích phân."
+  },
+  {
+    "id": "doc_co3005_001",
+    "courseId": "CO3005",
+    "title": "Slide Công nghệ phần mềm: Agile Scrum & Design Patterns",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Hoàng H",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-se-lecture/view",
+    "description": "Các mẫu thiết kế Factory, Singleton, Observer, Strategy."
+  },
+  {
+    "id": "doc_co2013_001",
+    "courseId": "CO2013",
+    "title": "Slide Kiến trúc máy tính: MIPS Datapath & Cache Memory",
+    "type": "lecture",
+    "semester": "HK242",
+    "lecturer": "TS. Đặng K",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-ca-lecture/view",
+    "description": "Phân tích hazard trong pipeline và tính toán tỉ lệ miss rate cache."
+  }
+]
