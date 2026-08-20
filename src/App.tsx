@@ -16,6 +16,7 @@ const CourseExamCompare = lazy(() => import('./pages/CourseExamCompare').then(m 
 const CourseReviews = lazy(() => import('./pages/CourseReviews').then(m => ({ default: m.CourseReviews })));
 const CourseInsights = lazy(() => import('./pages/CourseInsights').then(m => ({ default: m.CourseInsights })));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
+const UploadPage = lazy(() => import('./pages/UploadPage').then(m => ({ default: m.UploadPage })));
 
 export const App: React.FC = () => {
   return (
@@ -40,6 +41,9 @@ export const App: React.FC = () => {
                   <Route path="reviews" element={<CourseReviews />} />
                   <Route path="insights" element={<CourseInsights />} />
                 </Route>
+
+                {/* Upload / Contribute */}
+                <Route path="/upload" element={<UploadPage />} />
 
                 {/* 404 Fallback */}
                 <Route path="*" element={<NotFoundPage />} />

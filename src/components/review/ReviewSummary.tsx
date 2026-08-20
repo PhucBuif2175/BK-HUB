@@ -7,9 +7,10 @@ import { getDifficultyColor } from '../../utils/formatters';
 interface ReviewSummaryProps {
   stats: CourseStats;
   reviews: Review[];
+  onContributeClick?: () => void;
 }
 
-export const ReviewSummary: React.FC<ReviewSummaryProps> = ({ stats, reviews }) => {
+export const ReviewSummary: React.FC<ReviewSummaryProps> = ({ stats, reviews, onContributeClick }) => {
   return (
     <div className="glass-panel p-6 sm:p-8 rounded-3xl border border-slate-200/80 dark:border-slate-800/80 mb-8 space-y-6 shadow-sm">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
@@ -35,19 +36,18 @@ export const ReviewSummary: React.FC<ReviewSummaryProps> = ({ stats, reviews }) 
           </div>
         </div>
 
-        {/* Right: Submit Review action link (FR-REV-03) */}
+        {/* Right: Submit Review action (opens modal) */}
         <div>
-          <a
-            href="https://forms.google.com"
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={onContributeClick}
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 text-white text-xs sm:text-sm font-bold shadow-md shadow-indigo-500/20 hover:shadow-indigo-500/30 transition duration-200 active:scale-95"
           >
             <MessageSquarePlus className="w-4 h-4" />
             <span>Đóng góp review môn này</span>
-          </a>
+          </button>
           <p className="text-[11px] text-slate-400 dark:text-slate-500 mt-1.5 text-center md:text-right">
-            Qua Google Form (ẩn danh & bảo mật)
+            Ẩn danh &amp; bảo mật
           </p>
         </div>
       </div>

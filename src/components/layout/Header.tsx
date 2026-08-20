@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { BookOpen, Search, Sparkles, Menu, X, Compass, Sun, Moon } from 'lucide-react';
+import { BookOpen, Search, Menu, X, Compass, Sun, Moon, Upload } from 'lucide-react';
 import { SearchBar } from '../search/SearchBar';
 import { useTheme } from '../../context/ThemeContext';
 
@@ -88,15 +88,17 @@ export const Header: React.FC = () => {
               )}
             </button>
 
-            <a
-              href="https://forms.google.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="ml-1.5 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white shadow-md shadow-indigo-600/20 hover:shadow-indigo-600/30 transition active:scale-95"
+            <Link
+              to="/upload"
+              className={`ml-1.5 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition active:scale-95 ${
+                isActive('/upload')
+                  ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/20'
+                  : 'bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white shadow-md shadow-indigo-600/20 hover:shadow-indigo-600/30'
+              }`}
             >
-              <Sparkles className="w-3.5 h-3.5" />
-              Đóng góp Review
-            </a>
+              <Upload className="w-3.5 h-3.5" />
+              Đóng góp
+            </Link>
           </nav>
 
           {/* Mobile Right Controls */}
@@ -153,15 +155,14 @@ export const Header: React.FC = () => {
             >
               Danh mục tất cả môn học
             </Link>
-            <a
-              href="https://forms.google.com"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/upload"
+              onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-center gap-2 w-full mt-3 px-4 py-3 rounded-xl text-sm font-semibold bg-indigo-600 text-white"
             >
-              <Sparkles className="w-4 h-4" />
-              Đóng góp Review qua Form
-            </a>
+              <Upload className="w-4 h-4" />
+              Đóng góp tài liệu / review
+            </Link>
           </div>
         )}
       </header>

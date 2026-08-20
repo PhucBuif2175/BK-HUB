@@ -2,232 +2,342 @@
   {
     "id": "doc_co3057_001",
     "courseId": "CO3057",
-    "title": "Syllabus & Đề cương chi tiết môn Xử lý ảnh số",
+    "title": "Đề cương chi tiết & Kế hoạch giảng dạy môn Xử lý ảnh số",
     "type": "syllabus",
     "semester": "HK251",
     "lecturer": "TS. Nguyễn Văn A",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-syllabus-co3057/view",
-    "description": "Chuẩn đầu ra, kế hoạch giảng dạy 15 tuần và thang điểm đánh giá."
+    "description": "Chuẩn đầu ra môn học, kế hoạch 15 tuần học tập, tỷ trọng điểm quá trình, bài tập lớn và thi cuối kỳ."
   },
   {
     "id": "doc_co3057_002",
     "courseId": "CO3057",
-    "title": "Lecture 01-04: Digital Image Fundamentals & Spatial Transformations",
+    "title": "Bài giảng Chương 1–4: Cơ sở ảnh số & Các phép biến đổi không gian",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "TS. Nguyễn Văn A",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-lecture-co3057-01/view",
-    "description": "Cơ sở ảnh số, lấy mẫu, lượng tử hóa và các phép biến đổi không gian cơ bản."
+    "description": "Lấy mẫu, lượng tử hóa ảnh, quan hệ giữa các điểm ảnh và các phép biến đổi hình học (Affine, xoay, co giãn)."
   },
   {
     "id": "doc_co3057_003",
     "courseId": "CO3057",
-    "title": "Lecture 05-07: Image Enhancement & Filtering (Spatial & Frequency)",
+    "title": "Bài giảng Chương 5–7: Nâng cao chất lượng ảnh & Lọc miền tần số (Fourier 2D)",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "TS. Nguyễn Văn A",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-lecture-co3057-02/view",
-    "description": "Lọc không gian tuyến tính & phi tuyến, biến đổi Fourier 2D và bộ lọc tần số (ILPF, BLPF, GLPF)."
+    "description": "Lọc không gian tuyến tính và phi tuyến, biến đổi Fourier 2D rời rạc, thiết kế bộ lọc thông thấp (ILPF, BLPF, GLPF) và thông cao."
   },
   {
     "id": "doc_co3057_004",
     "courseId": "CO3057",
-    "title": "Lecture 08-11: Image Segmentation & Morphological Processing",
+    "title": "Bài giảng Chương 8–11: Phân đoạn ảnh & Xử lý hình thái học (Morphology)",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "TS. Nguyễn Văn A",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-lecture-co3057-03/view",
-    "description": "Kỹ thuật tách biên Sobel/Canny, phân đoạn ngưỡng Otsu, phép co giãn và xói mòn hình thái."
+    "description": "Kỹ thuật dò biên Sobel/Prewitt/Canny, phân đoạn ngưỡng Otsu tự động, phép co (Erosion), giãn (Dilation), đóng (Closing), mở (Opening)."
   },
   {
     "id": "doc_co3057_005",
     "courseId": "CO3057",
-    "title": "Bộ bài tập lớn Lab & Lời giải mẫu OpenCV Python",
+    "title": "Trọn bộ 5 bài Lab thực hành OpenCV Python & Source code mẫu",
     "type": "solution",
     "semester": "HK251",
     "lecturer": "ThS. Trần Thị B",
     "format": "zip",
     "url": "https://github.com/sample/dip-assignments-solutions",
-    "description": "Source code mẫu Python 5 bài Lab xử lý ảnh thực tế."
+    "description": "Hướng dẫn cài đặt môi trường Anaconda/Jupyter Notebook và mã nguồn hoàn chỉnh 5 bài lab xử lý ảnh thực tế."
   },
   {
     "id": "doc_co3057_006",
     "courseId": "CO3057",
-    "title": "Tóm tắt công thức trọng tâm thi Cuối kỳ Xử lý ảnh",
+    "title": "Cẩm nang ôn thi cấp tốc: Tóm tắt công thức trọng tâm Xử lý ảnh",
     "type": "note",
     "semester": "HK242",
-    "lecturer": "K20 Academic Club",
+    "lecturer": "CLB Học thuật Sinh viên K20",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-cheatsheet-dip/view",
-    "description": "Cheatsheet 4 trang gồm toàn bộ công thức Fourier 2D, ma trận tích chập và Otsu Threshold."
+    "description": "Cheatsheet 4 trang tổng hợp nhanh các ma trận tích chập, công thức biến đổi Fourier 2D, và thuật toán tách ngưỡng Otsu."
   },
   {
     "id": "doc_co3057_007",
     "courseId": "CO3057",
-    "title": "Sách tham khảo: Digital Image Processing (Gonzalez & Woods 4th Ed)",
+    "title": "Sách giáo trình: Digital Image Processing (Gonzalez & Woods - 4th Edition)",
     "type": "reference",
     "semester": "HK251",
     "lecturer": "TS. Nguyễn Văn A",
     "format": "pdf",
     "url": "https://archive.org/details/digital-image-processing-gonzalez",
-    "description": "Giáo trình kinh điển về môn Xử lý ảnh số."
+    "description": "Giáo trình chuẩn quốc tế môn Xử lý ảnh số, đầy đủ hình ảnh minh họa và bài tập cuối chương."
   },
   {
     "id": "doc_co2003_001",
     "courseId": "CO2003",
-    "title": "Slide bài giảng toàn tập DSA (Cây nhị phân, AVL, Graph, Splay Tree)",
+    "title": "Trọn bộ Slide bài giảng Cấu trúc dữ liệu & Giải thuật (12 Chương)",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "PGS.TS. Lê Hoài B",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-dsa-lectures/view",
-    "description": "Trọn bộ 12 chương bài giảng Cấu trúc dữ liệu và Giải thuật."
+    "description": "Từ danh sách liên kết, ngăn xếp, hàng đợi đến cây nhị phân, cây AVL, cây Splay, B-Tree và các thuật toán đồ thị."
   },
   {
     "id": "doc_co2003_002",
     "courseId": "CO2003",
-    "title": "Tổng hợp bài tập thực hành C++ Cấu trúc dữ liệu có Testcases",
+    "title": "Bộ bài tập thực hành C++ kèm Bộ Testcases chấm tự động",
     "type": "exercise",
     "semester": "HK251",
     "lecturer": "Bộ môn Khoa học Máy tính",
     "format": "zip",
     "url": "https://github.com/sample/dsa-lab-assignments",
-    "description": "Tập bài tập B-Tree, AVL Tree rotation và Dijkstra / Prim code C++."
+    "description": "Bài tập cài đặt cây AVL, cây Red-Black, Bảng băm đóng/mở và thuật toán Dijkstra trên ma trận kề/danh sách kề."
   },
   {
     "id": "doc_co2003_003",
     "courseId": "CO2003",
-    "title": "Giải chi tiết bài tập lớn Assignment 1 & 2 DSA",
+    "title": "Hướng dẫn thiết kế & Lời giải mẫu Bài tập lớn Assignment 1 & 2",
     "type": "solution",
     "semester": "HK242",
-    "lecturer": "Mentor Team",
+    "lecturer": "Đội ngũ Mentor Học thuật K21",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-dsa-assg-solution/view",
-    "description": "Hướng dẫn thiết kế kiến trúc và cài đặt cấu trúc dữ liệu cho bài tập lớn."
+    "description": "Phân tích kiến trúc chương trình, xử lý rò rỉ bộ nhớ (Memory Leak với Valgrind) và tối ưu độ phức tạp thời gian."
   },
   {
     "id": "doc_co2003_004",
     "courseId": "CO2003",
-    "title": "Cẩm nang ôn thi DSA: Phân tích độ phức tạp thời gian & không gian",
+    "title": "Sổ tay ôn thi: Bảng tổng hợp độ phức tạp Big-O & Thuật toán",
     "type": "note",
     "semester": "HK241",
-    "lecturer": "K21 Top Scorer",
+    "lecturer": "Sinh viên Top 1 K21",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-dsa-notes/view",
-    "description": "Bảng tổng hợp Big-O của tất cả cấu trúc dữ liệu và giải thuật."
+    "description": "So sánh thời gian Best/Average/Worst Case và bộ nhớ phụ của mọi thuật toán tìm kiếm, sắp xếp và cấu trúc cây."
+  },
+  {
+    "id": "doc_co2003_005",
+    "courseId": "CO2003",
+    "title": "Tuyển tập hướng dẫn tự cài đặt Cây AVL và Cây Đỏ-Đen từng bước",
+    "type": "note",
+    "semester": "HK242",
+    "lecturer": "Sinh viên K20",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-dsa-avl-guide/view",
+    "description": "Hình vẽ trực quan các trường hợp mất cân bằng và mã nguồn C++ mẫu cho từng phép xoay cây."
   },
   {
     "id": "doc_co2017_001",
     "courseId": "CO2017",
-    "title": "Bộ slide bài giảng Hệ điều hành (10 Chuyên đề)",
+    "title": "Bộ Slide bài giảng Hệ điều hành hoàn chỉnh (10 Chuyên đề)",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "TS. Phạm Quang C",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-os-slides/view",
-    "description": "Slide đầy đủ về Process, CPU Scheduling, Synchronization và Virtual Memory."
+    "description": "Cấu trúc nhân kernel, tiến trình & luồng, định thời CPU, đồng bộ hóa, bế tắc (Deadlock) và bộ nhớ ảo."
   },
   {
     "id": "doc_co2017_002",
     "courseId": "CO2017",
-    "title": "Tài liệu hướng dẫn thực hành Lab xv6 & C Linux System Calls",
+    "title": "Tài liệu hướng dẫn Lab thực hành kernel xv6 & Lệnh hệ thống C Linux",
     "type": "exercise",
     "semester": "HK251",
     "lecturer": "ThS. Đỗ Minh D",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-os-lab-xv6/view",
-    "description": "Hướng dẫn cài đặt system call và scheduler trong hệ điều hành giáo dục xv6."
+    "description": "Hướng dẫn biên dịch nhân hệ điều hành xv6, thêm system call mới và cài đặt thuật toán lập lịch CPU tùy chỉnh."
   },
   {
     "id": "doc_co2017_003",
     "courseId": "CO2017",
-    "title": "Tóm tắt ôn tập: Các bài toán Đồng bộ tiến trình kinh điển (Dining Philosophers, Producer-Consumer)",
+    "title": "Bí kíp ôn thi: Lời giải các bài toán Đồng bộ tiến trình kinh điển",
     "type": "note",
     "semester": "HK242",
-    "lecturer": "Academic Support Group",
+    "lecturer": "Nhóm Hỗ trợ Học tập BK",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-os-sync-notes/view",
-    "description": "Mẫu code Semaphore và Mutex giải quyết bài toán đồng bộ thường gặp trong đề thi."
+    "description": "Mã giả chuẩn mực giải bài toán Nhà hàng triết gia, Nhà máy sản xuất & Tiêu thụ, Đọc giả & Ghi giả bằng Semaphore và Mutex."
+  },
+  {
+    "id": "doc_co2017_004",
+    "courseId": "CO2017",
+    "title": "Bộ 50 bài tập tính toán Bộ nhớ ảo & Phân trang có lời giải chi tiết",
+    "type": "exercise",
+    "semester": "HK241",
+    "lecturer": "Bộ môn Hệ thống Máy tính",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-os-vm-exercises/view",
+    "description": "Dạng bài tính tỷ lệ Hit/Miss của TLB, xác định số trang lỗi (Page Faults) theo thuật toán FIFO, LRU, Optimal."
   },
   {
     "id": "doc_co3093_001",
     "courseId": "CO3093",
-    "title": "Bộ Slide Bài giảng Mạng máy tính chuẩn Kurose & Ross",
+    "title": "Bộ Slide bài giảng Mạng máy tính chuẩn giáo trình Kurose & Ross",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "PGS.TS. Vũ Đình E",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-network-slides/view",
-    "description": "Slide từ tầng Application xuống tầng Data Link."
+    "description": "Trọn bộ bài giảng phân tích mô hình TCP/IP từ Tầng Ứng dụng xuống Tầng Vật lý."
   },
   {
     "id": "doc_co3093_002",
     "courseId": "CO3093",
-    "title": "Tập bài tập tính toán Subnetting (Chia mạng con CIDR, VLSM)",
+    "title": "Tập 100 câu hỏi bài tập chia mạng con IP Subnetting (CIDR, VLSM)",
     "type": "exercise",
     "semester": "HK251",
-    "lecturer": "Bộ môn Mạng máy tính",
+    "lecturer": "Bộ môn Mạng Máy tính",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-subnetting-exercises/view",
-    "description": "100 câu hỏi bài tập chia mạng con và phân tích gói tin Wireshark."
+    "description": "Rèn luyện kỹ năng phân chia dải địa chỉ IP, xác định Network ID, Broadcast ID và số lượng Host khả dụng."
   },
   {
     "id": "doc_co3093_003",
     "courseId": "CO3093",
-    "title": "Lời giải chi tiết bài tập Wireshark Lab (HTTP, DNS, TCP)",
+    "title": "Báo cáo mẫu & Lời giải bài tập Lab phân tích gói tin Wireshark",
     "type": "solution",
     "semester": "HK242",
-    "lecturer": "Lab Assistant",
+    "lecturer": "Trợ giảng Lab",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-wireshark-solutions/view",
-    "description": "Ảnh chụp gói tin và phân tích trường cờ TCP 3-way handshake."
+    "description": "Ảnh chụp luồng gói tin thực tế, giải thích chi tiết các cờ SYN, ACK, FIN trong quá trình bắt tay TCP."
   },
   {
     "id": "doc_mt1003_001",
     "courseId": "MT1003",
-    "title": "Đề cương và bài tập Giải tích 1 ĐHBK",
+    "title": "Đề cương ôn tập & Danh mục bài tập trọng tâm Giải tích 1",
     "type": "syllabus",
     "semester": "HK251",
-    "lecturer": "Bộ môn Toán ứng dụng",
+    "lecturer": "Bộ môn Toán Ứng dụng",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-calculus-syllabus/view",
-    "description": "Danh mục bài tập trọng tâm trong sách bài tập Giải tích 1."
+    "description": "Tài liệu hướng dẫn phân loại bài tập từ dễ đến khó trong sách giáo khoa chính thức."
   },
   {
     "id": "doc_mt1003_002",
     "courseId": "MT1003",
-    "title": "Lời giải bài tập Tích phân suy rộng và Chuỗi số",
+    "title": "Lời giải chi tiết bài tập Tích phân suy rộng và Khảo sát chuỗi số",
     "type": "solution",
     "semester": "HK242",
     "lecturer": "CLB Gia sư Bách Khoa",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-calculus-solutions/view",
-    "description": "Chi tiết các phương pháp xét hội tụ chuỗi: D'Alembert, Cauchy, Tích phân."
+    "description": "Phương pháp áp dụng các tiêu chuẩn hội tụ D Alembert, Cauchy, Tích phân và tiêu chuẩn so sánh bất đẳng thức."
+  },
+  {
+    "id": "doc_mt1003_003",
+    "courseId": "MT1003",
+    "title": "Tuyển tập 10 bộ đề thi Giải tích 1 các năm gần nhất có đáp án",
+    "type": "solution",
+    "semester": "HK241",
+    "lecturer": "Nhóm Học tập K20",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus-past-exams/view",
+    "description": "Đề thi chính thức các học kỳ trước kèm theo lời giải tự luận chi tiết từng bước."
+  },
+  {
+    "id": "doc_mt2013_001",
+    "courseId": "MT2013",
+    "title": "Slide bài giảng Xác suất và Thống kê ứng dụng",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-lecture/view",
+    "description": "Biến ngẫu nhiên, hàm mật độ, kỳ vọng, phương sai, các phân phối chuẩn, Poisson, Student và hồi quy tuyến tính."
+  },
+  {
+    "id": "doc_mt2013_002",
+    "courseId": "MT2013",
+    "title": "Bảng tra cứu phân phối & Tóm tắt công thức kiểm định giả thuyết",
+    "type": "note",
+    "semester": "HK251",
+    "lecturer": "CLB Học thuật K21",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-notes/view",
+    "description": "Cheatsheet 3 trang tổng hợp công thức tính khoảng tin cậy và các miền bác bỏ cho bài toán kiểm định giả thuyết."
   },
   {
     "id": "doc_co3005_001",
     "courseId": "CO3005",
-    "title": "Slide Công nghệ phần mềm: Agile Scrum & Design Patterns",
+    "title": "Slide bài giảng: Quy trình Agile Scrum & Design Patterns trong SE",
     "type": "lecture",
     "semester": "HK251",
     "lecturer": "TS. Hoàng H",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-se-lecture/view",
-    "description": "Các mẫu thiết kế Factory, Singleton, Observer, Strategy."
+    "description": "Các mẫu thiết kế Creational, Structural, Behavioral và cách vận hành Sprint trong mô hình Scrum."
+  },
+  {
+    "id": "doc_co3005_002",
+    "courseId": "CO3005",
+    "title": "Cẩm nang vẽ biểu đồ UML chuẩn: Use Case, Sequence, Class Diagram",
+    "type": "note",
+    "semester": "HK242",
+    "lecturer": "Sinh viên K20",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-uml-guide/view",
+    "description": "Quy chuẩn đặt tên, quan hệ include/extend trong Use Case và mô hình hóa luồng dữ liệu bằng Sequence Diagram."
   },
   {
     "id": "doc_co2013_001",
     "courseId": "CO2013",
-    "title": "Slide Kiến trúc máy tính: MIPS Datapath & Cache Memory",
+    "title": "Slide bài giảng Kiến trúc máy tính: MIPS Datapath & Cache Hierarchy",
     "type": "lecture",
     "semester": "HK242",
     "lecturer": "TS. Đặng K",
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-ca-lecture/view",
-    "description": "Phân tích hazard trong pipeline và tính toán tỉ lệ miss rate cache."
+    "description": "Thiết kế khối điều khiển Control Unit, xử lý xung đột trong Pipeline và kiến trúc phân cấp bộ nhớ Cache L1/L2."
+  },
+  {
+    "id": "doc_co3109_001",
+    "courseId": "CO3109",
+    "title": "Slide bài giảng Trí tuệ nhân tạo: Không gian tìm kiếm & Thuật toán trò chơi",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn G",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-ai-lecture/view",
+    "description": "Thuật toán tìm kiếm A*, Heuristic admissible/consistent, thuật toán Minimax và quy tắc cắt tỉa Alpha-Beta."
+  },
+  {
+    "id": "doc_co4033_001",
+    "courseId": "CO4033",
+    "title": "Slide bài giảng An ninh mạng: Mật mã học ứng dụng & An toàn hệ thống",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Nguyễn Văn A",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-security-lecture/view",
+    "description": "Nguyên lý toán học của thuật toán RSA, mã hóa khối AES, hàm băm SHA-256, chứng chỉ số X.509 và an toàn mạng."
+  },
+  {
+    "id": "doc_ee2001_001",
+    "courseId": "EE2001",
+    "title": "Slide bài giảng Mạch điện 1: Phương pháp phân tích & Mạch ba pha",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Kỹ thuật Điện",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-ee-lecture/view",
+    "description": "Các định luật Kirchhoff, phương pháp biến đổi Thevenin/Norton và kỹ thuật giải mạch điện xoay chiều bằng số phức."
+  },
+  {
+    "id": "doc_im1023_001",
+    "courseId": "IM1023",
+    "title": "Slide bài giảng Quản trị học: Hoạch định, Tổ chức, Lãnh đạo & Kiểm soát",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "TS. Lê Văn M",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-management-lecture/view",
+    "description": "Tổng quan các trường phái quản trị, kỹ năng ra quyết định chiến lược và văn hóa doanh nghiệp hiện đại."
   }
 ]

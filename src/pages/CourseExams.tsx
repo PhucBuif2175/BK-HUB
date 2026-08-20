@@ -119,14 +119,20 @@ export const CourseExams: React.FC = () => {
           {/* Exams List (FR-EX-01, FR-EX-02, FR-EX-03) */}
           {filteredExams.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {filteredExams.map((exam) => (
-                <ExamCard
+              {filteredExams.map((exam, idx) => (
+                <div
                   key={exam.id}
-                  exam={exam}
-                  isSelected={selectedExamIds.includes(exam.id)}
-                  onToggleSelect={handleToggleSelect}
-                  selectable={true}
-                />
+                  className={filteredExams.length % 2 !== 0 && idx === filteredExams.length - 1
+                    ? 'md:col-span-2 md:max-w-xl md:mx-auto md:w-full'
+                    : ''}
+                >
+                  <ExamCard
+                    exam={exam}
+                    isSelected={selectedExamIds.includes(exam.id)}
+                    onToggleSelect={handleToggleSelect}
+                    selectable={true}
+                  />
+                </div>
               ))}
             </div>
           ) : (
@@ -180,11 +186,27 @@ export const CourseExams: React.FC = () => {
           )}
         </>
       ) : (
-        <EmptyState
-          title="Chưa có đề thi cho môn học này"
-          description="Đề thi của các năm trước đang được tổng hợp và bổ sung dữ liệu phân tích topic."
-          icon="book"
-        />
+        <div className="glass-panel rounded-2xl border border-slate-200/80 dark:border-slate-800/80 p-10 text-center space-y-4">
+          <div className="w-16 h-16 rounded-2xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center mx-auto">
+            <GraduationCap className="w-8 h-8 text-amber-500" />
+          </div>
+          <div>
+            <h3 className="text-base font-bold text-slate-800 dark:text-slate-100">
+              Chưa có đề thi cho môn học này
+            </h3>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-sm mx-auto">
+              Hãy đóng góp đề thi cũ để giúp các bạn sinh viên khoá sau ôn tập hiệu quả hơn!
+            </p>
+          </div>
+          <Link
+            to="/upload"
+            id="exam-empty-contribute-btn"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-violet-500 to-purple-600 hover:from-violet-600 hover:to-purple-700 text-white shadow-md shadow-violet-500/20 transition-all active:scale-[0.98]"
+          >
+            <GraduationCap className="w-4 h-4" />
+            Đóng góp đề thi đầu tiên
+          </Link>
+        </div>
       )}
     </div>
   );

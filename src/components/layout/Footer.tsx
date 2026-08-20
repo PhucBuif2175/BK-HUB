@@ -41,14 +41,9 @@ export const Footer: React.FC = () => {
               <Link to="/courses" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Danh mục môn học</Link>
             </li>
             <li>
-              <a
-                href="https://forms.google.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-indigo-600 dark:hover:text-indigo-400 transition"
-              >
-                Gửi đóng góp review môn học (Google Form)
-              </a>
+              <Link to="/upload" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition">
+                Đóng góp tài liệu / review
+              </Link>
             </li>
           </ul>
         </div>

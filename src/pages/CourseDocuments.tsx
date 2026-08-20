@@ -6,6 +6,7 @@ import { DocumentCard } from '../components/document/DocumentCard';
 import { DocumentFilter } from '../components/document/DocumentFilter';
 import { EmptyState } from '../components/search/EmptyState';
 import { FileText } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export const CourseDocuments: React.FC = () => {
   const { course } = useOutletContext<{ course: Course }>();
@@ -131,11 +132,27 @@ export const CourseDocuments: React.FC = () => {
           )}
         </>
       ) : (
-        <EmptyState
-          title="Chưa có tài liệu cho môn học này"
-          description="Hiện tại tài liệu của môn học này đang được ban biên tập tổng hợp và cập nhật."
-          icon="book"
-        />
+        <div className="glass-panel rounded-2xl border border-slate-200/80 dark:border-slate-800/80 p-10 text-center space-y-4">
+          <div className="w-16 h-16 rounded-2xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mx-auto">
+            <FileText className="w-8 h-8 text-blue-500" />
+          </div>
+          <div>
+            <h3 className="text-base font-bold text-slate-800 dark:text-slate-100">
+              Chưa có tài liệu cho môn học này
+            </h3>
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-sm mx-auto">
+              Hãy là người đầu tiên đóng góp slide, ghi chú hoặc lời giải cho các khóa sau!
+            </p>
+          </div>
+          <Link
+            to="/upload"
+            id="doc-empty-contribute-btn"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-indigo-500 to-violet-600 hover:from-indigo-600 hover:to-violet-700 text-white shadow-md shadow-indigo-500/20 transition-all active:scale-[0.98]"
+          >
+            <FileText className="w-4 h-4" />
+            Đóng góp tài liệu đầu tiên
+          </Link>
+        </div>
       )}
     </div>
   );

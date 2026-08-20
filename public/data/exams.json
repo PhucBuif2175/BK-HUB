@@ -11,10 +11,22 @@
     "url": "https://drive.google.com/file/d/sample-exam-co3057-hk251-final/view",
     "lecturer": "TS. Nguyễn Văn A",
     "topics": [
-      { "name": "Fourier Transform", "weight": 30 },
-      { "name": "Image Filtering", "weight": 25 },
-      { "name": "Segmentation", "weight": 25 },
-      { "name": "Morphology", "weight": 20 }
+      {
+        "name": "Biến đổi Fourier 2D & Bộ lọc tần số",
+        "weight": 30
+      },
+      {
+        "name": "Lọc ảnh miền không gian & Tích chập",
+        "weight": 25
+      },
+      {
+        "name": "Phân đoạn ảnh & Ngưỡng Otsu",
+        "weight": 25
+      },
+      {
+        "name": "Hình thái học ảnh (Erosion/Dilation)",
+        "weight": 20
+      }
     ]
   },
   {
@@ -25,14 +37,26 @@
     "durationMinutes": 90,
     "questionCount": 8,
     "openBook": false,
-    "difficulty": 4.0,
+    "difficulty": 4,
     "url": "https://drive.google.com/file/d/sample-exam-co3057-hk241-final/view",
     "lecturer": "TS. Nguyễn Văn A",
     "topics": [
-      { "name": "Fourier Transform", "weight": 25 },
-      { "name": "Image Filtering", "weight": 25 },
-      { "name": "Segmentation", "weight": 30 },
-      { "name": "Morphology", "weight": 20 }
+      {
+        "name": "Biến đổi Fourier 2D & Bộ lọc tần số",
+        "weight": 25
+      },
+      {
+        "name": "Lọc ảnh miền không gian & Tích chập",
+        "weight": 25
+      },
+      {
+        "name": "Phân đoạn ảnh & Tách biên Canny/Sobel",
+        "weight": 30
+      },
+      {
+        "name": "Hình thái học ảnh (Morphology)",
+        "weight": 20
+      }
     ]
   },
   {
@@ -47,10 +71,22 @@
     "url": "https://drive.google.com/file/d/sample-exam-co3057-hk231-final/view",
     "lecturer": "TS. Nguyễn Văn A",
     "topics": [
-      { "name": "Fourier Transform", "weight": 30 },
-      { "name": "Image Filtering", "weight": 20 },
-      { "name": "Segmentation", "weight": 25 },
-      { "name": "Color Models (RGB/HSI)", "weight": 25 }
+      {
+        "name": "Biến đổi Fourier 2D & Bộ lọc tần số",
+        "weight": 30
+      },
+      {
+        "name": "Lọc ảnh miền không gian & Tích chập",
+        "weight": 20
+      },
+      {
+        "name": "Phân đoạn ảnh & Ngưỡng Otsu",
+        "weight": 25
+      },
+      {
+        "name": "Mô hình màu (RGB / HSI / CMYK)",
+        "weight": 25
+      }
     ]
   },
   {
@@ -65,10 +101,22 @@
     "url": "https://drive.google.com/file/d/sample-exam-co3057-hk221-final/view",
     "lecturer": "ThS. Trần Thị B",
     "topics": [
-      { "name": "Fourier Transform", "weight": 20 },
-      { "name": "Image Filtering", "weight": 20 },
-      { "name": "Histogram Equalization", "weight": 30 },
-      { "name": "Segmentation", "weight": 30 }
+      {
+        "name": "Biến đổi Fourier 2D",
+        "weight": 20
+      },
+      {
+        "name": "Lọc không gian & Mặt nạ Laplacian",
+        "weight": 20
+      },
+      {
+        "name": "Cân bằng Histogram (Histogram Equalization)",
+        "weight": 30
+      },
+      {
+        "name": "Phân đoạn ảnh & Tách ngưỡng",
+        "weight": 30
+      }
     ]
   },
   {
@@ -83,9 +131,18 @@
     "url": "https://drive.google.com/file/d/sample-exam-co3057-hk251-midterm/view",
     "lecturer": "TS. Nguyễn Văn A",
     "topics": [
-      { "name": "Spatial Transformations", "weight": 40 },
-      { "name": "Image Filtering", "weight": 40 },
-      { "name": "Histogram Processing", "weight": 20 }
+      {
+        "name": "Biến đổi không gian & Nội suy điểm ảnh",
+        "weight": 40
+      },
+      {
+        "name": "Lọc ảnh không gian tuyến tính & phi tuyến",
+        "weight": 40
+      },
+      {
+        "name": "Biến đổi Histogram & Độ tương phản",
+        "weight": 20
+      }
     ]
   },
   {
@@ -100,10 +157,22 @@
     "url": "https://drive.google.com/file/d/sample-exam-dsa-hk251/view",
     "lecturer": "PGS.TS. Lê Hoài B",
     "topics": [
-      { "name": "AVL & Red-Black Tree", "weight": 30 },
-      { "name": "Graph Algorithms (Dijkstra/Prim)", "weight": 30 },
-      { "name": "Hash Table & Collisions", "weight": 20 },
-      { "name": "Sorting Complexity", "weight": 20 }
+      {
+        "name": "Cây AVL & Cây Đỏ-Đen (Red-Black)",
+        "weight": 30
+      },
+      {
+        "name": "Thuật toán Đồ thị (Dijkstra, Prim, Kruskal)",
+        "weight": 30
+      },
+      {
+        "name": "Bảng băm (Hash Table) & Xử lý xung đột",
+        "weight": 20
+      },
+      {
+        "name": "Độ phức tạp thuật toán Sắp xếp (Sorting)",
+        "weight": 20
+      }
     ]
   },
   {
@@ -118,10 +187,22 @@
     "url": "https://drive.google.com/file/d/sample-exam-dsa-hk242/view",
     "lecturer": "PGS.TS. Lê Hoài B",
     "topics": [
-      { "name": "AVL & Red-Black Tree", "weight": 35 },
-      { "name": "Graph Algorithms (Dijkstra/Prim)", "weight": 25 },
-      { "name": "B-Tree Insertion/Deletion", "weight": 25 },
-      { "name": "Heap & Priority Queue", "weight": 15 }
+      {
+        "name": "Cây AVL & Cây Đỏ-Đen (Red-Black)",
+        "weight": 35
+      },
+      {
+        "name": "Thuật toán Đồ thị (Dijkstra / Bellman-Ford)",
+        "weight": 25
+      },
+      {
+        "name": "Cây B-Tree (Chèn / Xóa khóa)",
+        "weight": 25
+      },
+      {
+        "name": "Hàng đợi ưu tiên & Heap (Min/Max Heap)",
+        "weight": 15
+      }
     ]
   },
   {
@@ -136,10 +217,78 @@
     "url": "https://drive.google.com/file/d/sample-exam-dsa-hk241/view",
     "lecturer": "TS. Phạm Quang C",
     "topics": [
-      { "name": "AVL & Red-Black Tree", "weight": 25 },
-      { "name": "Graph Algorithms (Dijkstra/Prim)", "weight": 35 },
-      { "name": "Dynamic Programming", "weight": 25 },
-      { "name": "Sorting Complexity", "weight": 15 }
+      {
+        "name": "Cây AVL & Cây Đỏ-Đen (Red-Black)",
+        "weight": 25
+      },
+      {
+        "name": "Thuật toán Đồ thị (Dijkstra / Prim)",
+        "weight": 35
+      },
+      {
+        "name": "Quy hoạch động (Dynamic Programming)",
+        "weight": 25
+      },
+      {
+        "name": "Độ phức tạp thuật toán Sắp xếp",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_co2003_hk232_final",
+    "courseId": "CO2003",
+    "semester": "HK232",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 35,
+    "openBook": false,
+    "difficulty": 3.9,
+    "url": "https://drive.google.com/file/d/sample-exam-dsa-hk232/view",
+    "lecturer": "TS. Phạm Quang C",
+    "topics": [
+      {
+        "name": "Danh sách liên kết, Stack & Queue",
+        "weight": 20
+      },
+      {
+        "name": "Cây nhị phân tìm kiếm & Cây AVL",
+        "weight": 30
+      },
+      {
+        "name": "Duyệt đồ thị BFS / DFS & Ứng dụng",
+        "weight": 30
+      },
+      {
+        "name": "Tìm kiếm & Sắp xếp nâng cao",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_co2003_hk251_midterm",
+    "courseId": "CO2003",
+    "semester": "HK251",
+    "type": "midterm",
+    "durationMinutes": 60,
+    "questionCount": 20,
+    "openBook": false,
+    "difficulty": 3.8,
+    "url": "https://drive.google.com/file/d/sample-exam-dsa-hk251-mid/view",
+    "lecturer": "PGS.TS. Lê Hoài B",
+    "topics": [
+      {
+        "name": "Mảng động & Danh sách liên kết đơn/đôi",
+        "weight": 30
+      },
+      {
+        "name": "Ngăn xếp (Stack), Hàng đợi (Queue) & Đệ quy",
+        "weight": 35
+      },
+      {
+        "name": "Cây nhị phân tìm kiếm (BST)",
+        "weight": 35
+      }
     ]
   },
   {
@@ -150,14 +299,26 @@
     "durationMinutes": 90,
     "questionCount": 6,
     "openBook": false,
-    "difficulty": 4.0,
+    "difficulty": 4,
     "url": "https://drive.google.com/file/d/sample-exam-os-hk251/view",
     "lecturer": "TS. Phạm Quang C",
     "topics": [
-      { "name": "Process Synchronization (Semaphore)", "weight": 35 },
-      { "name": "Virtual Memory & Page Replacement", "weight": 30 },
-      { "name": "Deadlock (Banker's Algorithm)", "weight": 20 },
-      { "name": "CPU Scheduling", "weight": 15 }
+      {
+        "name": "Đồng bộ tiến trình (Semaphore, Mutex)",
+        "weight": 35
+      },
+      {
+        "name": "Bộ nhớ ảo & Thuật toán thay thế trang",
+        "weight": 30
+      },
+      {
+        "name": "Tránh Deadlock (Thuật toán Banker)",
+        "weight": 20
+      },
+      {
+        "name": "Định thời CPU (RR, SJF, Multilevel)",
+        "weight": 15
+      }
     ]
   },
   {
@@ -172,10 +333,52 @@
     "url": "https://drive.google.com/file/d/sample-exam-os-hk242/view",
     "lecturer": "TS. Phạm Quang C",
     "topics": [
-      { "name": "Process Synchronization (Semaphore)", "weight": 40 },
-      { "name": "Virtual Memory & Page Replacement", "weight": 25 },
-      { "name": "File System Architecture", "weight": 20 },
-      { "name": "CPU Scheduling", "weight": 15 }
+      {
+        "name": "Đồng bộ tiến trình (Bài toán Triết gia ăn tối)",
+        "weight": 40
+      },
+      {
+        "name": "Bộ nhớ ảo & Phân trang 2 cấp (TLB)",
+        "weight": 25
+      },
+      {
+        "name": "Hệ thống tập tin (i-node, FAT, Ext4)",
+        "weight": 20
+      },
+      {
+        "name": "Định thời CPU & Điều độ I/O",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_co2017_hk231_final",
+    "courseId": "CO2017",
+    "semester": "HK231",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 6,
+    "openBook": false,
+    "difficulty": 4.2,
+    "url": "https://drive.google.com/file/d/sample-exam-os-hk231/view",
+    "lecturer": "TS. Nguyễn Văn D",
+    "topics": [
+      {
+        "name": "Đồng bộ tiến trình (Producer-Consumer)",
+        "weight": 30
+      },
+      {
+        "name": "Quản lý bộ nhớ & Thuật toán LRU/FIFO",
+        "weight": 35
+      },
+      {
+        "name": "Phát hiện và phục hồi Deadlock",
+        "weight": 20
+      },
+      {
+        "name": "Lập lịch đĩa (SCAN, C-SCAN, FCFS)",
+        "weight": 15
+      }
     ]
   },
   {
@@ -190,10 +393,52 @@
     "url": "https://drive.google.com/file/d/sample-exam-network-hk251/view",
     "lecturer": "PGS.TS. Vũ Đình E",
     "topics": [
-      { "name": "IP Subnetting & CIDR", "weight": 30 },
-      { "name": "TCP Flow & Congestion Control", "weight": 30 },
-      { "name": "Routing Algorithms (Dijkstra/Bellman-Ford)", "weight": 25 },
-      { "name": "Application Protocols (HTTP/DNS)", "weight": 15 }
+      {
+        "name": "Chia mạng con IP Subnetting & CIDR/VLSM",
+        "weight": 30
+      },
+      {
+        "name": "Giao thức TCP: Điều khiển luồng & Tắc nghẽn",
+        "weight": 30
+      },
+      {
+        "name": "Thuật toán Định tuyến (Dijkstra / Bellman-Ford)",
+        "weight": 25
+      },
+      {
+        "name": "Giao thức Tầng ứng dụng (HTTP, DNS, DHCP)",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_co3093_hk242_final",
+    "courseId": "CO3093",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 75,
+    "questionCount": 40,
+    "openBook": false,
+    "difficulty": 3.5,
+    "url": "https://drive.google.com/file/d/sample-exam-network-hk242/view",
+    "lecturer": "PGS.TS. Vũ Đình E",
+    "topics": [
+      {
+        "name": "Chia mạng con IP Subnetting",
+        "weight": 25
+      },
+      {
+        "name": "Giao thức TCP / UDP & Bắt tay 3 bước",
+        "weight": 35
+      },
+      {
+        "name": "Định tuyến OSPF / BGP",
+        "weight": 25
+      },
+      {
+        "name": "Giao thức Tầng liên kết dữ liệu & CSMA/CD",
+        "weight": 15
+      }
     ]
   },
   {
@@ -206,11 +451,256 @@
     "openBook": false,
     "difficulty": 4.4,
     "url": "https://drive.google.com/file/d/sample-exam-calculus-hk251/view",
-    "lecturer": "Bộ môn Toán ứng dụng",
+    "lecturer": "Bộ môn Toán Ứng dụng",
     "topics": [
-      { "name": "Tích phân suy rộng", "weight": 35 },
-      { "name": "Chuỗi số & Chuỗi lũy thừa", "weight": 35 },
-      { "name": "Đạo hàm & Cực trị hàm 1 biến", "weight": 30 }
+      {
+        "name": "Tích phân suy rộng loại 1 & loại 2",
+        "weight": 35
+      },
+      {
+        "name": "Chuỗi số & Chuỗi lũy thừa Taylor-Maclaurin",
+        "weight": 35
+      },
+      {
+        "name": "Đạo hàm & Cực trị hàm một biến thực",
+        "weight": 30
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk242_final",
+    "courseId": "MT1003",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.6,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus-hk242/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân xác định & Ứng dụng hình học",
+        "weight": 30
+      },
+      {
+        "name": "Xét sự hội tụ của chuỗi số",
+        "weight": 30
+      },
+      {
+        "name": "Khai triển chuỗi hàm & Bán kính hội tụ",
+        "weight": 25
+      },
+      {
+        "name": "Phương trình vi phân cấp 1",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_mt2013_hk251_final",
+    "courseId": "MT2013",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 3.8,
+    "url": "https://drive.google.com/file/d/sample-exam-stats-hk251/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Biến ngẫu nhiên & Phân phối xác suất thông dụng",
+        "weight": 35
+      },
+      {
+        "name": "Ước lượng điểm & Khoảng tin cậy cho kỳ vọng/tỷ lệ",
+        "weight": 30
+      },
+      {
+        "name": "Kiểm định giả thuyết thống kê (Z-test, T-test)",
+        "weight": 35
+      }
+    ]
+  },
+  {
+    "id": "exam_co3005_hk251_final",
+    "courseId": "CO3005",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 6,
+    "openBook": true,
+    "difficulty": 3,
+    "url": "https://drive.google.com/file/d/sample-exam-se-hk251/view",
+    "lecturer": "TS. Hoàng H",
+    "topics": [
+      {
+        "name": "Các mẫu thiết kế (Design Patterns GoF)",
+        "weight": 35
+      },
+      {
+        "name": "Mô hình hóa UML & Ca sử dụng (Use Cases)",
+        "weight": 30
+      },
+      {
+        "name": "Quy trình phát triển phần mềm Agile/Scrum",
+        "weight": 20
+      },
+      {
+        "name": "Kiểm thử phần mềm (Unit Test, Integration Test)",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_co2013_hk251_final",
+    "courseId": "CO2013",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 7,
+    "openBook": false,
+    "difficulty": 4.1,
+    "url": "https://drive.google.com/file/d/sample-exam-ca-hk251/view",
+    "lecturer": "TS. Đặng K",
+    "topics": [
+      {
+        "name": "Đường ống MIPS Pipelining & Xử lý Hazard",
+        "weight": 40
+      },
+      {
+        "name": "Bộ nhớ Cache & Tỷ lệ Miss Rate",
+        "weight": 30
+      },
+      {
+        "name": "Tập lệnh Assembly MIPS & Thiết kế Datapath",
+        "weight": 20
+      },
+      {
+        "name": "Phân cấp bộ nhớ & Bộ nhớ ảo",
+        "weight": 10
+      }
+    ]
+  },
+  {
+    "id": "exam_co3109_hk251_final",
+    "courseId": "CO3109",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 6,
+    "openBook": false,
+    "difficulty": 3.9,
+    "url": "https://drive.google.com/file/d/sample-exam-ai-hk251/view",
+    "lecturer": "TS. Nguyễn G",
+    "topics": [
+      {
+        "name": "Thuật toán tìm kiếm không gian trạng thái (A*, UCS)",
+        "weight": 35
+      },
+      {
+        "name": "Trò chơi đối kháng Minimax & Cắt tỉa Alpha-Beta",
+        "weight": 30
+      },
+      {
+        "name": "Biểu diễn tri thức & Suy diễn logic mệnh đề/vị từ",
+        "weight": 20
+      },
+      {
+        "name": "Học máy cơ bản (Cây quyết định, Hồi quy)",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_co4033_hk251_final",
+    "courseId": "CO4033",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 7,
+    "openBook": false,
+    "difficulty": 3.3,
+    "url": "https://drive.google.com/file/d/sample-exam-security-hk251/view",
+    "lecturer": "TS. Nguyễn Văn A",
+    "topics": [
+      {
+        "name": "Mã hóa khóa đối xứng (AES, DES, Chế độ CBC)",
+        "weight": 30
+      },
+      {
+        "name": "Mã hóa khóa công khai (RSA, Trao đổi khóa Diffie-Hellman)",
+        "weight": 30
+      },
+      {
+        "name": "Hàm băm an toàn SHA & Chữ ký số điện tử",
+        "weight": 25
+      },
+      {
+        "name": "Giao thức SSL/TLS & Các hình thức tấn công mạng",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_ee2001_hk251_final",
+    "courseId": "EE2001",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 5,
+    "openBook": false,
+    "difficulty": 4,
+    "url": "https://drive.google.com/file/d/sample-exam-circuit-hk251/view",
+    "lecturer": "Bộ môn Kỹ thuật Điện",
+    "topics": [
+      {
+        "name": "Phân tích mạch DC: Phương pháp thế nút & dòng nhánh",
+        "weight": 30
+      },
+      {
+        "name": "Định lý Thevenin, Norton & Truyền công suất cực đại",
+        "weight": 30
+      },
+      {
+        "name": "Phân tích mạch xoay chiều AC ở chế độ xác lập sin",
+        "weight": 25
+      },
+      {
+        "name": "Mạch ba pha đối xứng & Công suất tác dụng/phản kháng",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_im1023_hk242_final",
+    "courseId": "IM1023",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 60,
+    "questionCount": 50,
+    "openBook": false,
+    "difficulty": 2.3,
+    "url": "https://drive.google.com/file/d/sample-exam-management-hk242/view",
+    "lecturer": "TS. Lê Văn M",
+    "topics": [
+      {
+        "name": "Chức năng Hoạch định & Chiến lược doanh nghiệp",
+        "weight": 30
+      },
+      {
+        "name": "Chức năng Tổ chức & Cơ cấu bộ máy quản lý",
+        "weight": 25
+      },
+      {
+        "name": "Chức năng Lãnh đạo, Động viên nhân viên & Giao tiếp",
+        "weight": 25
+      },
+      {
+        "name": "Chức năng Kiểm soát & Ra quyết định quản trị",
+        "weight": 20
+      }
     ]
   }
 ]
