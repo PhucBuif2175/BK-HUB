@@ -442,88 +442,6 @@
     ]
   },
   {
-    "id": "exam_mt1003_hk251_final",
-    "courseId": "MT1003",
-    "semester": "HK251",
-    "type": "final",
-    "durationMinutes": 90,
-    "questionCount": 30,
-    "openBook": false,
-    "difficulty": 4.4,
-    "url": "https://drive.google.com/file/d/sample-exam-calculus-hk251/view",
-    "lecturer": "Bộ môn Toán Ứng dụng",
-    "topics": [
-      {
-        "name": "Tích phân suy rộng loại 1 & loại 2",
-        "weight": 35
-      },
-      {
-        "name": "Chuỗi số & Chuỗi lũy thừa Taylor-Maclaurin",
-        "weight": 35
-      },
-      {
-        "name": "Đạo hàm & Cực trị hàm một biến thực",
-        "weight": 30
-      }
-    ]
-  },
-  {
-    "id": "exam_mt1003_hk242_final",
-    "courseId": "MT1003",
-    "semester": "HK242",
-    "type": "final",
-    "durationMinutes": 90,
-    "questionCount": 30,
-    "openBook": false,
-    "difficulty": 4.6,
-    "url": "https://drive.google.com/file/d/sample-exam-calculus-hk242/view",
-    "lecturer": "Bộ môn Toán Ứng dụng",
-    "topics": [
-      {
-        "name": "Tích phân xác định & Ứng dụng hình học",
-        "weight": 30
-      },
-      {
-        "name": "Xét sự hội tụ của chuỗi số",
-        "weight": 30
-      },
-      {
-        "name": "Khai triển chuỗi hàm & Bán kính hội tụ",
-        "weight": 25
-      },
-      {
-        "name": "Phương trình vi phân cấp 1",
-        "weight": 15
-      }
-    ]
-  },
-  {
-    "id": "exam_mt2013_hk251_final",
-    "courseId": "MT2013",
-    "semester": "HK251",
-    "type": "final",
-    "durationMinutes": 90,
-    "questionCount": 30,
-    "openBook": false,
-    "difficulty": 3.8,
-    "url": "https://drive.google.com/file/d/sample-exam-stats-hk251/view",
-    "lecturer": "Bộ môn Toán Ứng dụng",
-    "topics": [
-      {
-        "name": "Biến ngẫu nhiên & Phân phối xác suất thông dụng",
-        "weight": 35
-      },
-      {
-        "name": "Ước lượng điểm & Khoảng tin cậy cho kỳ vọng/tỷ lệ",
-        "weight": 30
-      },
-      {
-        "name": "Kiểm định giả thuyết thống kê (Z-test, T-test)",
-        "weight": 35
-      }
-    ]
-  },
-  {
     "id": "exam_co3005_hk251_final",
     "courseId": "CO3005",
     "semester": "HK251",
@@ -700,6 +618,570 @@
       {
         "name": "Chức năng Kiểm soát & Ra quyết định quản trị",
         "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk251_final",
+    "courseId": "MT1003",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.5,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus1-hk251/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân suy rộng (Loại 1 & 2)",
+        "weight": 35
+      },
+      {
+        "name": "Chuỗi số & Chuỗi lũy thừa Taylor",
+        "weight": 35
+      },
+      {
+        "name": "Đạo hàm, Vi phân & Khảo sát hàm số",
+        "weight": 30
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk251_midterm",
+    "courseId": "MT1003",
+    "semester": "HK251",
+    "type": "midterm",
+    "durationMinutes": 60,
+    "questionCount": 25,
+    "openBook": false,
+    "difficulty": 4.2,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus1-hk251-mid/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Giới hạn hàm số & Vô cùng bé tương đương",
+        "weight": 35
+      },
+      {
+        "name": "Đạo hàm cấp cao & Công thức Leibniz",
+        "weight": 35
+      },
+      {
+        "name": "Tích phân bất định & Đổi biến số",
+        "weight": 30
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk242_final",
+    "courseId": "MT1003",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.6,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus1-hk242/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân xác định & Ứng dụng tính diện tích/thể tích",
+        "weight": 30
+      },
+      {
+        "name": "Tiêu chuẩn hội tụ chuỗi (D Alembert, Cauchy, Tích phân)",
+        "weight": 35
+      },
+      {
+        "name": "Khai triển chuỗi Maclaurin & Tính tổng chuỗi",
+        "weight": 25
+      },
+      {
+        "name": "Phương trình vi phân cấp 1 tuyến tính",
+        "weight": 10
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk241_final",
+    "courseId": "MT1003",
+    "semester": "HK241",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.3,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus1-hk241/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân suy rộng với tham số",
+        "weight": 30
+      },
+      {
+        "name": "Chuỗi số đan dấu & Tiêu chuẩn Leibniz",
+        "weight": 30
+      },
+      {
+        "name": "Bán kính & Miền hội tụ của chuỗi lũy thừa",
+        "weight": 25
+      },
+      {
+        "name": "Ứng dụng hình học của đạo hàm & Tiếp tuyến",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1003_hk232_final",
+    "courseId": "MT1003",
+    "semester": "HK232",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 28,
+    "openBook": false,
+    "difficulty": 4.1,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus1-hk232/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân suy rộng",
+        "weight": 35
+      },
+      {
+        "name": "Chuỗi số & Chuỗi hàm",
+        "weight": 35
+      },
+      {
+        "name": "Cực trị hàm một biến & Quy tắc L Hopital",
+        "weight": 30
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1005_hk251_final",
+    "courseId": "MT1005",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.7,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus2-hk251/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân đường loại 2 & Định lý Green",
+        "weight": 30
+      },
+      {
+        "name": "Tích phân mặt loại 2 & Định lý Gauss-Ostrogradsky",
+        "weight": 25
+      },
+      {
+        "name": "Tích phân bội 2 & bội 3 (Tọa độ cực/cầu/trụ)",
+        "weight": 25
+      },
+      {
+        "name": "Phương trình vi phân cấp 2 hệ số hằng",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1005_hk251_midterm",
+    "courseId": "MT1005",
+    "semester": "HK251",
+    "type": "midterm",
+    "durationMinutes": 60,
+    "questionCount": 25,
+    "openBook": false,
+    "difficulty": 4.3,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus2-hk251-mid/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Đạo hàm riêng & Vi phân toàn phần hàm nhiều biến",
+        "weight": 35
+      },
+      {
+        "name": "Cực trị tự do & Cực trị có điều kiện Lagrange",
+        "weight": 35
+      },
+      {
+        "name": "Tích phân bội hai trong tọa độ Đề-các & Tọa độ cực",
+        "weight": 30
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1005_hk242_final",
+    "courseId": "MT1005",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.5,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus2-hk242/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân đường loại 1 & loại 2",
+        "weight": 30
+      },
+      {
+        "name": "Tích phân mặt & Định lý Stokes",
+        "weight": 25
+      },
+      {
+        "name": "Tích phân bội ba trong tọa độ cầu",
+        "weight": 25
+      },
+      {
+        "name": "Phương trình vi phân cấp 1 (Tách biến, Bernoulli)",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1005_hk241_final",
+    "courseId": "MT1005",
+    "semester": "HK241",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.4,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus2-hk241/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Định lý Green & Tính công của lực dọc đường cong",
+        "weight": 30
+      },
+      {
+        "name": "Thông lượng trường vectơ qua mặt kín (Gauss)",
+        "weight": 30
+      },
+      {
+        "name": "Tích phân kép đổi thứ tự lấy tích phân",
+        "weight": 20
+      },
+      {
+        "name": "Hệ phương trình vi phân tuyến tính",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1005_hk232_final",
+    "courseId": "MT1005",
+    "semester": "HK232",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 28,
+    "openBook": false,
+    "difficulty": 4.2,
+    "url": "https://drive.google.com/file/d/sample-exam-calculus2-hk232/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Tích phân đường & Mặt",
+        "weight": 40
+      },
+      {
+        "name": "Tích phân bội 2 và 3",
+        "weight": 35
+      },
+      {
+        "name": "Phương trình vi phân cấp 2",
+        "weight": 25
+      }
+    ]
+  },
+  {
+    "id": "exam_mt2013_hk251_final",
+    "courseId": "MT2013",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4,
+    "url": "https://drive.google.com/file/d/sample-exam-stats-hk251/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Kiểm định giả thuyết thống kê (Z-test, T-test, Chi-square)",
+        "weight": 35
+      },
+      {
+        "name": "Ước lượng điểm & Khoảng tin cậy cho kỳ vọng / tỷ lệ",
+        "weight": 30
+      },
+      {
+        "name": "Biến ngẫu nhiên liên tục (Phân phối chuẩn, Student, Fisher)",
+        "weight": 20
+      },
+      {
+        "name": "Hồi quy tuyến tính đơn & Hệ số tương quan Pearson",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_mt2013_hk251_midterm",
+    "courseId": "MT2013",
+    "semester": "HK251",
+    "type": "midterm",
+    "durationMinutes": 60,
+    "questionCount": 25,
+    "openBook": false,
+    "difficulty": 3.7,
+    "url": "https://drive.google.com/file/d/sample-exam-stats-hk251-mid/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Công thức xác suất toàn phần & Công thức Bayes",
+        "weight": 35
+      },
+      {
+        "name": "Biến ngẫu nhiên rời rạc (Nhị thức, Poisson, Siêu bội)",
+        "weight": 35
+      },
+      {
+        "name": "Kỳ vọng, Phương sai, Độ lệch chuẩn & Hiệp phương sai",
+        "weight": 30
+      }
+    ]
+  },
+  {
+    "id": "exam_mt2013_hk242_final",
+    "courseId": "MT2013",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 3.9,
+    "url": "https://drive.google.com/file/d/sample-exam-stats-hk242/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Kiểm định so sánh 2 kỳ vọng & 2 tỷ lệ",
+        "weight": 35
+      },
+      {
+        "name": "Khoảng tin cậy cho phương sai (Chi-square)",
+        "weight": 25
+      },
+      {
+        "name": "Hàm mật độ đồng thời của biến ngẫu nhiên 2 chiều",
+        "weight": 25
+      },
+      {
+        "name": "Định lý giới hạn trung tâm (CLT)",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_mt2013_hk241_final",
+    "courseId": "MT2013",
+    "semester": "HK241",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 3.8,
+    "url": "https://drive.google.com/file/d/sample-exam-stats-hk241/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Kiểm định giả thuyết về tỷ lệ & kỳ vọng",
+        "weight": 35
+      },
+      {
+        "name": "Phân phối xác suất biến ngẫu nhiên liên tục",
+        "weight": 30
+      },
+      {
+        "name": "Ước lượng vững & Ước lượng không chệch",
+        "weight": 20
+      },
+      {
+        "name": "Độc lập thống kê & Xác suất có điều kiện",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "id": "exam_mt2013_hk232_final",
+    "courseId": "MT2013",
+    "semester": "HK232",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 3.6,
+    "url": "https://drive.google.com/file/d/sample-exam-stats-hk232/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Thống kê suy diễn & Kiểm định",
+        "weight": 45
+      },
+      {
+        "name": "Biến ngẫu nhiên & Phân phối",
+        "weight": 35
+      },
+      {
+        "name": "Xác suất cổ điển & Bayes",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1007_hk251_final",
+    "courseId": "MT1007",
+    "semester": "HK251",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.1,
+    "url": "https://drive.google.com/file/d/sample-exam-algebra-hk251/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Trị riêng, Vectơ riêng & Chéo hóa ma trận",
+        "weight": 35
+      },
+      {
+        "name": "Không gian Euclid & Trực chuẩn hóa Gram-Schmidt",
+        "weight": 25
+      },
+      {
+        "name": "Ánh xạ tuyến tính & Ma trận biểu diễn",
+        "weight": 20
+      },
+      {
+        "name": "Dạng toàn phương & Đưa về dạng chính tắc Lagrange",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1007_hk251_midterm",
+    "courseId": "MT1007",
+    "semester": "HK251",
+    "type": "midterm",
+    "durationMinutes": 60,
+    "questionCount": 25,
+    "openBook": false,
+    "difficulty": 3.8,
+    "url": "https://drive.google.com/file/d/sample-exam-algebra-hk251-mid/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Hệ phương trình đại số tuyến tính & Định lý Kronecker-Capelli",
+        "weight": 40
+      },
+      {
+        "name": "Định thức ma trận & Ma trận nghịch đảo",
+        "weight": 35
+      },
+      {
+        "name": "Hạng của ma trận & Các phép biến đổi sơ cấp",
+        "weight": 25
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1007_hk242_final",
+    "courseId": "MT1007",
+    "semester": "HK242",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4.3,
+    "url": "https://drive.google.com/file/d/sample-exam-algebra-hk242/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Chéo hóa ma trận trực giao & Ma trận đối xứng",
+        "weight": 30
+      },
+      {
+        "name": "Không gian con, Cơ sở, Số chiều & Tọa độ vectơ",
+        "weight": 30
+      },
+      {
+        "name": "Nhân (Ker) và Ảnh (Im) của ánh xạ tuyến tính",
+        "weight": 20
+      },
+      {
+        "name": "Dạng toàn phương xác định dương / âm (Tiêu chuẩn Sylvester)",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1007_hk241_final",
+    "courseId": "MT1007",
+    "semester": "HK241",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 30,
+    "openBook": false,
+    "difficulty": 4,
+    "url": "https://drive.google.com/file/d/sample-exam-algebra-hk241/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Đa thức đặc trưng & Tính lũy thừa ma trận qua chéo hóa",
+        "weight": 30
+      },
+      {
+        "name": "Hình chiếu vuông góc lên không gian con & Khoảng cách",
+        "weight": 25
+      },
+      {
+        "name": "Không gian vectơ Rn & Độc lập tuyến tính",
+        "weight": 25
+      },
+      {
+        "name": "Hệ phương trình tuyến tính thuần nhất",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "id": "exam_mt1007_hk232_final",
+    "courseId": "MT1007",
+    "semester": "HK232",
+    "type": "final",
+    "durationMinutes": 90,
+    "questionCount": 28,
+    "openBook": false,
+    "difficulty": 3.9,
+    "url": "https://drive.google.com/file/d/sample-exam-algebra-hk232/view",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "topics": [
+      {
+        "name": "Trị riêng & Vectơ riêng",
+        "weight": 35
+      },
+      {
+        "name": "Không gian vectơ & Cơ sở",
+        "weight": 35
+      },
+      {
+        "name": "Ma trận & Hệ phương trình",
+        "weight": 30
       }
     ]
   }

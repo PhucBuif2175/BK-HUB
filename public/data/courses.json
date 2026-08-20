@@ -7,7 +7,14 @@
     "credits": 3,
     "description": "Môn học trang bị kiến thức cơ bản về xử lý ảnh số: biểu diễn ảnh số, biến đổi không gian, lọc ảnh miền không gian và miền tần số (Fourier Transform), phục hồi ảnh, phân đoạn ảnh (Segmentation), và hình thái học ảnh (Morphology).",
     "prerequisite": "CO2003 (DSA), MT1003 (Giải tích 1)",
-    "tags": ["image", "processing", "cv", "computer-vision", "fourier", "filtering"],
+    "tags": [
+      "image",
+      "processing",
+      "cv",
+      "computer-vision",
+      "fourier",
+      "filtering"
+    ],
     "featured": true
   },
   {
@@ -18,7 +25,14 @@
     "credits": 4,
     "description": "Cung cấp các cấu trúc dữ liệu nền tảng (Array, Linked List, Stack, Queue, Tree, AVL, Red-Black Tree, B-Tree, Graph, Hash Table) và các thuật toán tìm kiếm, sắp xếp, duyệt đồ thị, giải thuật quy hoạch động, tham lam.",
     "prerequisite": "CO1005 (Nhập môn Lập trình)",
-    "tags": ["dsa", "algorithms", "data-structures", "trees", "graphs", "sorting"],
+    "tags": [
+      "dsa",
+      "algorithms",
+      "data-structures",
+      "trees",
+      "graphs",
+      "sorting"
+    ],
     "featured": true
   },
   {
@@ -29,7 +43,14 @@
     "credits": 3,
     "description": "Nghiên cứu nguyên lý cấu trúc và hoạt động của hệ điều hành hiện đại: Quản lý tiến trình & luồng, định thời CPU, đồng bộ tiến trình (Semaphore, Mutex), Deadlock, quản lý bộ nhớ (Paging, Segmentation, Virtual Memory) và hệ thống tập tin.",
     "prerequisite": "CO2013 (Kiến trúc Máy tính)",
-    "tags": ["os", "operating-systems", "processes", "threads", "deadlock", "memory-management"],
+    "tags": [
+      "os",
+      "operating-systems",
+      "processes",
+      "threads",
+      "deadlock",
+      "memory-management"
+    ],
     "featured": true
   },
   {
@@ -40,7 +61,14 @@
     "credits": 3,
     "description": "Kiến trúc mạng Internet và mô hình phân tầng OSI / TCP-IP. Chi tiết các tầng Application (HTTP, DNS, SMTP), Transport (TCP, UDP, Congestion Control), Network (IP, Routing: OSPF, BGP) và Data Link.",
     "prerequisite": "CO2017 (Hệ điều hành)",
-    "tags": ["network", "tcp-ip", "routing", "transport", "dns", "http"],
+    "tags": [
+      "network",
+      "tcp-ip",
+      "routing",
+      "transport",
+      "dns",
+      "http"
+    ],
     "featured": true
   },
   {
@@ -51,7 +79,14 @@
     "credits": 3,
     "description": "Quy trình phát triển phần mềm (Agile/Scrum, Waterfall), phân tích yêu cầu (Use Cases, User Stories), thiết kế kiến trúc hệ thống, Design Patterns (GoF), Clean Architecture, và kiểm thử phần mềm.",
     "prerequisite": "CO2003 (Cấu trúc dữ liệu và Giải thuật)",
-    "tags": ["software-engineering", "se", "agile", "scrum", "design-patterns", "testing"],
+    "tags": [
+      "software-engineering",
+      "se",
+      "agile",
+      "scrum",
+      "design-patterns",
+      "testing"
+    ],
     "featured": false
   },
   {
@@ -62,7 +97,13 @@
     "credits": 3,
     "description": "Tập lệnh MIPS/RISC-V, đường truyền dữ liệu (Datapath), kỹ thuật Pipelining, bộ nhớ Cache (Direct-mapped, Set-associative), và kiến trúc bộ vi xử lý hiện đại.",
     "prerequisite": "CO1023 (Hệ thống số)",
-    "tags": ["architecture", "mips", "risc-v", "pipeline", "cache"],
+    "tags": [
+      "architecture",
+      "mips",
+      "risc-v",
+      "pipeline",
+      "cache"
+    ],
     "featured": false
   },
   {
@@ -73,7 +114,13 @@
     "credits": 4,
     "description": "Hàm số một biến số thực, giới hạn và sự liên tục, đạo hàm và vi phân, tích phân bất định và xác định, chuỗi số và chuỗi hàm, chuỗi lũy thừa Taylor-Maclaurin.",
     "prerequisite": "Toán phổ thông",
-    "tags": ["calculus", "math", "derivatives", "integrals", "series"],
+    "tags": [
+      "calculus",
+      "math",
+      "derivatives",
+      "integrals",
+      "series"
+    ],
     "featured": true
   },
   {
@@ -84,7 +131,13 @@
     "credits": 3,
     "description": "Không gian biến cố và xác suất, biến ngẫu nhiên một chiều và nhiều chiều, các phân phối xác suất thông dụng (Binomial, Poisson, Normal, Student), ước lượng tham số và kiểm định giả thuyết thống kê.",
     "prerequisite": "MT1003 (Giải tích 1)",
-    "tags": ["probability", "statistics", "distributions", "hypothesis-testing", "estimation"],
+    "tags": [
+      "probability",
+      "statistics",
+      "distributions",
+      "hypothesis-testing",
+      "estimation"
+    ],
     "featured": false
   },
   {
@@ -95,7 +148,13 @@
     "credits": 3,
     "description": "Các định luật cơ bản KCL, KVL trong mạch điện. Phương pháp phân tích mạch điện một chiều và xoay chiều sin. Mạch cộng hưởng, công suất tác dụng và phản kháng, mạch ba pha.",
     "prerequisite": "Vật lý đại cương 2",
-    "tags": ["circuit", "kcl", "kvl", "ac-power", "resonance"],
+    "tags": [
+      "circuit",
+      "kcl",
+      "kvl",
+      "ac-power",
+      "resonance"
+    ],
     "featured": false
   },
   {
@@ -106,7 +165,12 @@
     "credits": 2,
     "description": "Tổng quan về quản trị trong tổ chức: Hoạch định chiến lược, tổ chức bộ máy, lãnh đạo và tạo động lực cho nhân viên, kiểm soát và ra quyết định quản trị.",
     "prerequisite": "Không có",
-    "tags": ["management", "leadership", "planning", "organization"],
+    "tags": [
+      "management",
+      "leadership",
+      "planning",
+      "organization"
+    ],
     "featured": false
   },
   {
@@ -117,7 +181,13 @@
     "credits": 3,
     "description": "Các giải thuật tìm kiếm không gian trạng thái (A*, Heuristic, Minimax Alpha-Beta), biểu diễn tri thức và suy diễn logic, học máy cơ bản (Linear Regression, Decision Tree, Neural Networks).",
     "prerequisite": "CO2003 (DSA), MT2013 (Xác suất thống kê)",
-    "tags": ["ai", "artificial-intelligence", "a-star", "minimax", "machine-learning"],
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "a-star",
+      "minimax",
+      "machine-learning"
+    ],
     "featured": false
   },
   {
@@ -128,7 +198,54 @@
     "credits": 3,
     "description": "Mã hóa đối xứng (AES, DES) và bất đối xứng (RSA, ECC), hàm băm và chữ ký số, chứng chỉ số SSL/TLS, các hình thức tấn công mạng và kỹ thuật phòng thủ.",
     "prerequisite": "CO3093 (Mạng máy tính)",
-    "tags": ["security", "cryptography", "rsa", "aes", "ssl", "cybersecurity"],
+    "tags": [
+      "security",
+      "cryptography",
+      "rsa",
+      "aes",
+      "ssl",
+      "cybersecurity"
+    ],
     "featured": false
+  },
+  {
+    "id": "MT1005",
+    "code": "MT1005",
+    "name": "Giải tích 2",
+    "faculty": "Khoa Khoa học Ứng dụng",
+    "credits": 4,
+    "description": "Hàm nhiều biến số thực: giới hạn, đạo hàm riêng, vi phân toàn phần, cực trị tự do và cực trị có điều kiện (nhân tử Lagrange). Tích phân bội (bội hai, bội ba trong các hệ tọa độ Đề-các, cực, cầu, trụ). Tích phân đường loại 1 & 2, tích phân mặt loại 1 & 2, các định lý liên hệ Green, Gauss-Ostrogradsky, Stokes. Phương trình vi phân cấp 1 và cấp 2 hệ số hằng.",
+    "prerequisite": "MT1003 (Giải tích 1)",
+    "tags": [
+      "calculus-2",
+      "multivariable",
+      "double-integral",
+      "triple-integral",
+      "line-integral",
+      "surface-integral",
+      "differential-equations",
+      "green-stokes"
+    ],
+    "featured": true
+  },
+  {
+    "id": "MT1007",
+    "code": "MT1007",
+    "name": "Đại số tuyến tính",
+    "faculty": "Khoa Khoa học Ứng dụng",
+    "credits": 3,
+    "description": "Hệ phương trình đại số tuyến tính (phương pháp khử Gauss-Jordan). Ma trận và Định thức. Không gian vectơ, không gian con, hệ độc lập tuyến tính, cơ sở và số chiều (Dimension), không gian Euclid và trực chuẩn hóa Gram-Schmidt. Ánh xạ tuyến tính và ma trận biểu diễn. Trị riêng, vectơ riêng và bài toán chéo hóa ma trận. Dạng toàn phương và phân loại mặt bậc hai.",
+    "prerequisite": "Toán phổ thông",
+    "tags": [
+      "linear-algebra",
+      "matrix",
+      "determinant",
+      "vector-space",
+      "eigenvalues",
+      "eigenvectors",
+      "diagonalization",
+      "gram-schmidt"
+    ],
+    "featured": true
   }
 ]

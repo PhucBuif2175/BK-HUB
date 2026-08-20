@@ -66,11 +66,13 @@ export const HomePage: React.FC = () => {
           <div className="flex items-center justify-center gap-2 mt-3 text-xs text-slate-500 flex-wrap">
             <span className="font-medium">Gợi ý tìm kiếm nhanh:</span>
             {[
-              { label: 'CO3057 - Xử lý ảnh', to: '/courses/CO3057' },
-              { label: 'CO2003 - DSA', to: '/courses/CO2003' },
-              { label: 'CO2017 - Hệ điều hành', to: '/courses/CO2017' },
               { label: 'MT1003 - Giải tích 1', to: '/courses/MT1003' },
-              { label: 'CO3093 - Mạng máy tính', to: '/courses/CO3093' },
+              { label: 'MT1005 - Giải tích 2', to: '/courses/MT1005' },
+              { label: 'MT1007 - Đại số tuyến tính', to: '/courses/MT1007' },
+              { label: 'MT2013 - Xác suất thống kê', to: '/courses/MT2013' },
+              { label: 'CO2003 - DSA', to: '/courses/CO2003' },
+              { label: 'CO3057 - Xử lý ảnh', to: '/courses/CO3057' },
+              { label: 'CO2017 - Hệ điều hành', to: '/courses/CO2017' },
               { label: 'CO3109 - AI', to: '/courses/CO3109' },
             ].map((tag) => (
               <Link

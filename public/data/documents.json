@@ -209,61 +209,6 @@
     "description": "Ảnh chụp luồng gói tin thực tế, giải thích chi tiết các cờ SYN, ACK, FIN trong quá trình bắt tay TCP."
   },
   {
-    "id": "doc_mt1003_001",
-    "courseId": "MT1003",
-    "title": "Đề cương ôn tập & Danh mục bài tập trọng tâm Giải tích 1",
-    "type": "syllabus",
-    "semester": "HK251",
-    "lecturer": "Bộ môn Toán Ứng dụng",
-    "format": "pdf",
-    "url": "https://drive.google.com/file/d/sample-calculus-syllabus/view",
-    "description": "Tài liệu hướng dẫn phân loại bài tập từ dễ đến khó trong sách giáo khoa chính thức."
-  },
-  {
-    "id": "doc_mt1003_002",
-    "courseId": "MT1003",
-    "title": "Lời giải chi tiết bài tập Tích phân suy rộng và Khảo sát chuỗi số",
-    "type": "solution",
-    "semester": "HK242",
-    "lecturer": "CLB Gia sư Bách Khoa",
-    "format": "pdf",
-    "url": "https://drive.google.com/file/d/sample-calculus-solutions/view",
-    "description": "Phương pháp áp dụng các tiêu chuẩn hội tụ D Alembert, Cauchy, Tích phân và tiêu chuẩn so sánh bất đẳng thức."
-  },
-  {
-    "id": "doc_mt1003_003",
-    "courseId": "MT1003",
-    "title": "Tuyển tập 10 bộ đề thi Giải tích 1 các năm gần nhất có đáp án",
-    "type": "solution",
-    "semester": "HK241",
-    "lecturer": "Nhóm Học tập K20",
-    "format": "pdf",
-    "url": "https://drive.google.com/file/d/sample-calculus-past-exams/view",
-    "description": "Đề thi chính thức các học kỳ trước kèm theo lời giải tự luận chi tiết từng bước."
-  },
-  {
-    "id": "doc_mt2013_001",
-    "courseId": "MT2013",
-    "title": "Slide bài giảng Xác suất và Thống kê ứng dụng",
-    "type": "lecture",
-    "semester": "HK251",
-    "lecturer": "Bộ môn Toán Ứng dụng",
-    "format": "pdf",
-    "url": "https://drive.google.com/file/d/sample-stats-lecture/view",
-    "description": "Biến ngẫu nhiên, hàm mật độ, kỳ vọng, phương sai, các phân phối chuẩn, Poisson, Student và hồi quy tuyến tính."
-  },
-  {
-    "id": "doc_mt2013_002",
-    "courseId": "MT2013",
-    "title": "Bảng tra cứu phân phối & Tóm tắt công thức kiểm định giả thuyết",
-    "type": "note",
-    "semester": "HK251",
-    "lecturer": "CLB Học thuật K21",
-    "format": "pdf",
-    "url": "https://drive.google.com/file/d/sample-stats-notes/view",
-    "description": "Cheatsheet 3 trang tổng hợp công thức tính khoảng tin cậy và các miền bác bỏ cho bài toán kiểm định giả thuyết."
-  },
-  {
     "id": "doc_co3005_001",
     "courseId": "CO3005",
     "title": "Slide bài giảng: Quy trình Agile Scrum & Design Patterns trong SE",
@@ -339,5 +284,225 @@
     "format": "pdf",
     "url": "https://drive.google.com/file/d/sample-management-lecture/view",
     "description": "Tổng quan các trường phái quản trị, kỹ năng ra quyết định chiến lược và văn hóa doanh nghiệp hiện đại."
+  },
+  {
+    "id": "doc_mt1003_001",
+    "courseId": "MT1003",
+    "title": "Đề cương chi tiết & Danh mục bài tập trọng tâm Giải tích 1 ĐHBK",
+    "type": "syllabus",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus1-syllabus/view",
+    "description": "Chuẩn đầu ra, kế hoạch 15 tuần học tập và danh mục các bài tập bắt buộc trong sách bài tập Giải tích 1."
+  },
+  {
+    "id": "doc_mt1003_002",
+    "courseId": "MT1003",
+    "title": "Trọn bộ Slide bài giảng Giải tích 1 (Chương 1–6 đầy đủ)",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus1-slides/view",
+    "description": "Từ hàm số một biến, giới hạn & vô cùng bé, đạo hàm & vi phân, tích phân bất định / xác định đến lý thuyết chuỗi số và chuỗi hàm."
+  },
+  {
+    "id": "doc_mt1003_003",
+    "courseId": "MT1003",
+    "title": "Lời giải chi tiết bài tập Tích phân suy rộng & Khảo sát sự hội tụ chuỗi số",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "CLB Gia sư Bách Khoa",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus1-solutions/view",
+    "description": "Hướng dẫn áp dụng các tiêu chuẩn D Alembert, Cauchy, Tích phân Maclaurin và tiêu chuẩn so sánh bất đẳng thức tương đương."
+  },
+  {
+    "id": "doc_mt1003_004",
+    "courseId": "MT1003",
+    "title": "Tuyển tập 10 bộ đề thi Giải tích 1 các năm gần nhất có đáp án chi tiết",
+    "type": "solution",
+    "semester": "HK241",
+    "lecturer": "Nhóm Học thuật K20",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus1-past-exams/view",
+    "description": "Bộ đề thi chính thức các học kỳ kèm lời giải tự luận chi tiết từng bước, giúp sinh viên làm quen với cấu trúc đề và bẫy thường gặp."
+  },
+  {
+    "id": "doc_mt1003_005",
+    "courseId": "MT1003",
+    "title": "Cheatsheet tóm tắt công thức trọng tâm thi Giữa kỳ & Cuối kỳ Giải tích 1",
+    "type": "note",
+    "semester": "HK251",
+    "lecturer": "CLB Học thuật Sinh viên",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus1-cheatsheet/view",
+    "description": "Tài liệu 4 trang cô đọng toàn bộ bảng nguyên hàm mở rộng, quy tắc L Hopital, các dạng vô cùng bé tương đương và công thức khai triển Taylor thông dụng."
+  },
+  {
+    "id": "doc_mt1005_001",
+    "courseId": "MT1005",
+    "title": "Đề cương chi tiết môn học Giải tích 2 & Thang điểm đánh giá",
+    "type": "syllabus",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus2-syllabus/view",
+    "description": "Quy chuẩn đánh giá môn học: Bài tập tuần (BKT), thi giữa kỳ tự luận, thi cuối kỳ trắc nghiệm kết hợp tự luận."
+  },
+  {
+    "id": "doc_mt1005_002",
+    "courseId": "MT1005",
+    "title": "Trọn bộ Slide bài giảng Giải tích 2: Hàm nhiều biến, Tích phân bội, Đường, Mặt & PTVP",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus2-slides/view",
+    "description": "Đầy đủ 5 chương bài giảng có hình vẽ 3D trực quan: Cực trị hàm 2 biến, Tích phân kép/bội ba, Tích phân đường loại 1-2, Tích phân mặt loại 1-2, Định lý Green/Gauss/Stokes và Phương trình vi phân."
+  },
+  {
+    "id": "doc_mt1005_003",
+    "courseId": "MT1005",
+    "title": "Sổ tay công thức & Thuật toán giải Tích phân bội trong các hệ tọa độ (Cực, Trụ, Cầu)",
+    "type": "note",
+    "semester": "HK251",
+    "lecturer": "Đội ngũ Mentor Bách Khoa",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus2-handbook/view",
+    "description": "Hướng dẫn cách vẽ miền lấy tích phân, xác định cận tích phân trong không gian 3 chiều và kỹ thuật tính định thức Jacobi khi đổi biến số."
+  },
+  {
+    "id": "doc_mt1005_004",
+    "courseId": "MT1005",
+    "title": "Tuyển tập đề thi Giải tích 2 các học kỳ (HK201–HK242) có lời giải chi tiết",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "K21 High Scorer Group",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus2-past-exams/view",
+    "description": "Phân tích các dạng bài phân loại điểm 9-10: Tích phân mặt kín không chứa gốc tọa độ, tính công của lực dọc đường cong không kín, giải PTVP cấp 2 vế phải đặc biệt."
+  },
+  {
+    "id": "doc_mt1005_005",
+    "courseId": "MT1005",
+    "title": "Bộ bài tập ôn tập Phương trình vi phân cấp 1 & cấp 2 hệ số hằng",
+    "type": "exercise",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-calculus2-ode-exercises/view",
+    "description": "Hơn 80 bài tập rèn luyện phương pháp biến thiên hằng số Lagrange, phương pháp hệ số bất định và giải hệ PTVP tuyến tính thuần nhất."
+  },
+  {
+    "id": "doc_mt2013_001",
+    "courseId": "MT2013",
+    "title": "Đề cương & Hướng dẫn học tập môn Xác suất và Thống kê",
+    "type": "syllabus",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-syllabus/view",
+    "description": "Nội dung cốt lõi từ không gian mẫu, đại lượng ngẫu nhiên đến lý thuyết ước lượng thống kê và kiểm định giả thuyết."
+  },
+  {
+    "id": "doc_mt2013_002",
+    "courseId": "MT2013",
+    "title": "Trọn bộ Slide bài giảng Xác suất và Thống kê ứng dụng",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-slides/view",
+    "description": "Slide chi tiết về biến ngẫu nhiên 1 chiều & 2 chiều, hàm mật độ, kỳ vọng/phương sai, các quy luật phân phối xác suất kinh điển và phương pháp hồi quy tuyến tính."
+  },
+  {
+    "id": "doc_mt2013_003",
+    "courseId": "MT2013",
+    "title": "Bảng tra cứu phân phối chuẩn Laplace, Student, Chi-square & Fisher",
+    "type": "reference",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-tables/view",
+    "description": "Bảng số liệu chuẩn dùng trong phòng thi chính thức để tra giá trị tới hạn và xác suất tích lũy."
+  },
+  {
+    "id": "doc_mt2013_004",
+    "courseId": "MT2013",
+    "title": "Cheatsheet tóm tắt công thức Kiểm định giả thuyết & Ước lượng khoảng tin cậy",
+    "type": "note",
+    "semester": "HK251",
+    "lecturer": "CLB Học thuật K21",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-cheatsheet/view",
+    "description": "Sơ đồ cây quyết định (Decision Tree) chọn nhanh tiêu chuẩn kiểm định: Khi nào dùng Z-test, T-test mẫu độc lập / mẫu cặp, khi nào dùng Chi-square test."
+  },
+  {
+    "id": "doc_mt2013_005",
+    "courseId": "MT2013",
+    "title": "Tuyển tập 200 câu hỏi trắc nghiệm ôn thi XSTK kèm giải thích chi tiết",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "Ban Học thuật Sinh viên BK",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-stats-quiz-solutions/view",
+    "description": "Tổng hợp các câu hỏi trắc nghiệm phân loại cao, mẹo bấm máy tính Casio tính nhanh giá trị trung bình mẫu, độ lệch chuẩn mẫu và hệ số hồi quy."
+  },
+  {
+    "id": "doc_mt1007_001",
+    "courseId": "MT1007",
+    "title": "Đề cương chi tiết & Danh mục bài tập môn Đại số tuyến tính ĐHBK",
+    "type": "syllabus",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-algebra-syllabus/view",
+    "description": "Quy chuẩn học tập, đề cương 5 chương trọng tâm và hướng dẫn phân loại bài tập tự luận / trắc nghiệm."
+  },
+  {
+    "id": "doc_mt1007_002",
+    "courseId": "MT1007",
+    "title": "Trọn bộ Slide bài giảng Đại số tuyến tính chuẩn (5 Chương)",
+    "type": "lecture",
+    "semester": "HK251",
+    "lecturer": "Bộ môn Toán Ứng dụng",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-algebra-slides/view",
+    "description": "Ma trận & Định thức, Hệ phương trình tuyến tính, Không gian vectơ & Không gian Euclid, Ánh xạ tuyến tính, Trị riêng - Vectơ riêng & Dạng toàn phương."
+  },
+  {
+    "id": "doc_mt1007_003",
+    "courseId": "MT1007",
+    "title": "Cẩm nang giải nhanh: Thuật toán trực chuẩn hóa Gram-Schmidt & Chéo hóa ma trận",
+    "type": "note",
+    "semester": "HK251",
+    "lecturer": "K21 Academic Group",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-algebra-gram-schmidt-notes/view",
+    "description": "Hướng dẫn từng bước tìm ma trận làm chéo P, tính lũy thừa ma trận A^n, tìm cơ sở trực chuẩn và hình chiếu trực giao của một vectơ lên không gian con."
+  },
+  {
+    "id": "doc_mt1007_004",
+    "courseId": "MT1007",
+    "title": "Tuyển tập bộ đề thi Đại số tuyến tính các năm có đáp án & lời giải chi tiết",
+    "type": "solution",
+    "semester": "HK242",
+    "lecturer": "CLB Gia sư Bách Khoa",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-algebra-past-exams/view",
+    "description": "Bộ đề thi Giữa kỳ và Cuối kỳ từ HK201 đến HK242 kèm lời giải mẫu, phân tích các lỗi tính toán sai sót ma trận thường gặp."
+  },
+  {
+    "id": "doc_mt1007_005",
+    "courseId": "MT1007",
+    "title": "Tóm tắt lý thuyết: Không gian con, Cơ sở, Số chiều & Dạng toàn phương",
+    "type": "note",
+    "semester": "HK251",
+    "lecturer": "Sinh viên Top 1 Toán K22",
+    "format": "pdf",
+    "url": "https://drive.google.com/file/d/sample-algebra-summary/view",
+    "description": "Bảng đối chiếu các khái niệm trừu tượng, mẹo chứng minh không gian con, phương pháp đưa dạng toàn phương về chính tắc bằng phép biến đổi trực giao."
   }
 ]
