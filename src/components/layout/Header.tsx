@@ -72,7 +72,6 @@ export const Header: React.FC = () => {
               <Compass className="w-4 h-4" />
               Danh mục môn
             </Link>
-
             {/* Theme Toggle Button */}
             <button
               type="button"

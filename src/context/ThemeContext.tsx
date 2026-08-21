@@ -13,7 +13,8 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<Theme>(() => {
     const saved = localStorage.getItem('app-theme') as Theme;
-    return saved === 'dark' ? 'dark' : 'light'; // Default to light theme
+    // If user has a saved preference, use it; otherwise default to light
+    return saved === 'dark' ? 'dark' : 'light';
   });
 
   useEffect(() => {

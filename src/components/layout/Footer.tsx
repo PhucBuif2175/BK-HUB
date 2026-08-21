@@ -45,6 +45,16 @@ export const Footer: React.FC = () => {
                 Đóng góp tài liệu / review
               </Link>
             </li>
+            <li>
+              <Link to="/wireframe" className="text-amber-600 dark:text-amber-400 font-semibold hover:underline flex items-center gap-1 transition">
+                <span>Mô hình thô (Wireframe Slide)</span>
+              </Link>
+            </li>
+            <li>
+              <Link to="/poc" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline flex items-center gap-1 transition">
+                <span>Bản mẫu POC Interactive (Demo)</span>
+              </Link>
+            </li>
           </ul>
         </div>
 
